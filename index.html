@@ -62,6 +62,7 @@ h1{font:800 clamp(32px,6vw,52px)/1.2 "Archivo","Noto Sans KR",sans-serif;font-st
 .chip{flex:none;min-height:40px;padding:0 14px;border:1.5px solid var(--line);background:none;border-radius:0;cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .chip.t[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+@media(min-width:601px){.chips{flex-wrap:wrap;overflow:visible;flex:1 1 100%}}
 .q{flex:1 1 200px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);background:var(--bg);font-size:16px;border-radius:0}
 </style>
 <nav class="bar" aria-label="필터">
