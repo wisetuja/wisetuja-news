@@ -34,8 +34,12 @@ h1{font:800 clamp(32px,6vw,52px)/1.2 "Archivo","Noto Sans KR",sans-serif;font-st
 .upd{text-align:right;font-size:14px;color:var(--mute)}
 .upd b{display:block;color:var(--ink);font-size:16px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--line);border-bottom:2px solid var(--line);margin-top:22px}
-.stats div{padding:12px 0 10px;border-left:1px solid var(--soft);padding-left:16px}
-.stats div:first-child{border-left:0;padding-left:0}
+.stats button{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:12px 0 10px 16px;border-left:1px solid var(--soft);position:relative}
+.stats button:hover span,.stats button[aria-pressed=true] span{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.stats button[aria-pressed=true]{background:var(--panel)}
+.stats button:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.stats button:first-child{border-left:0;padding-left:0}
+.stats button[aria-pressed=true]:first-child{padding-left:10px}
 .stats b{display:block;font:800 clamp(30px,5vw,44px)/1 "Archivo",sans-serif;font-stretch:112%}
 .stats .r b{color:var(--red)}
 .stats span{font-size:14px;color:var(--mute)}
@@ -50,9 +54,9 @@ h1{font:800 clamp(32px,6vw,52px)/1.2 "Archivo","Noto Sans KR",sans-serif;font-st
     <div class="upd">마지막 업데이트<b id="upd">불러오는 중…</b></div>
   </div>
   <div class="stats">
-    <div><b id="sAll">–</b><span>전체 뉴스</span></div>
-    <div class="r"><b id="sHot">–</b><span>중요 뉴스</span></div>
-    <div><b id="sKr">–</b><span>한국 영향</span></div>
+    <button id="tAll" aria-pressed="true"><b id="sAll">–</b><span>전체 뉴스</span></button>
+    <button class="r" id="tHot" aria-pressed="false"><b id="sHot">–</b><span>중요 뉴스 보기</span></button>
+    <button id="tKr" aria-pressed="false"><b id="sKr">–</b><span>한국 영향 보기</span></button>
   </div>
 </header>
 
@@ -113,7 +117,7 @@ header{border-top-width:8px;padding:18px 0 14px}
 h1{font-size:30px;line-height:1.25}
 .sub{font-size:14px}
 .stats{margin-top:14px}
-.stats div{padding:8px 0 6px 10px}
+.stats button{padding:8px 0 6px 10px}
 .stats b{font-size:28px}
 .stats span{font-size:12px}
 .bar{padding:8px 0}
@@ -147,9 +151,17 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const WD=["일","월","화","수","목","금","토"];
 
 $("cats").innerHTML=CATS.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==="전체"}">${esc(c)}</button>`).join("");
-$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.cat=b.dataset.c;for(const x of $("cats").children)x.setAttribute("aria-pressed",x===b);render()});
-for(const [id,k] of [["fHot","hot"],["fKr","kr"]])$(id).addEventListener("click",e=>{st[k]=!st[k];e.currentTarget.setAttribute("aria-pressed",st[k]);render()});
-$("q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();render()});
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st.cat=b.dataset.c;for(const x of $("cats").children)x.setAttribute("aria-pressed",x===b);syncTop();render()});
+function syncTop(){$("fHot").setAttribute("aria-pressed",st.hot);$("fKr").setAttribute("aria-pressed",st.kr);
+  $("tHot").setAttribute("aria-pressed",st.hot);$("tKr").setAttribute("aria-pressed",st.kr);
+  $("tAll").setAttribute("aria-pressed",!st.hot&&!st.kr&&st.cat==="전체"&&!st.q)}
+for(const [id,k] of [["fHot","hot"],["fKr","kr"]])$(id).addEventListener("click",()=>{st[k]=!st[k];syncTop();render()});
+const toList=()=>{const b=document.querySelector(".bar");if(b)window.scrollTo({top:b.offsetTop,behavior:"smooth"})};
+$("tHot").addEventListener("click",()=>{st.hot=!st.hot;st.kr=false;syncTop();render();toList()});
+$("tKr").addEventListener("click",()=>{st.kr=!st.kr;st.hot=false;syncTop();render();toList()});
+$("tAll").addEventListener("click",()=>{st.hot=false;st.kr=false;st.cat="전체";st.q="";$("q").value="";
+  for(const x of $("cats").children)x.setAttribute("aria-pressed",x.dataset.c==="전체");syncTop();render();toList()});
+$("q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();syncTop();render()});
 $("list").addEventListener("click",e=>{const h=e.target.closest(".head");if(!h)return;const it=h.parentElement,id=it.dataset.id;
   if(st.open.has(id))st.open.delete(id);else st.open.add(id);it.classList.toggle("open");h.setAttribute("aria-expanded",it.classList.contains("open"))});
 
