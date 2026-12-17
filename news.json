@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.18 (금) 00:08 KST",
+ "updated_ko": "2026.12.18 (금) 07:10 KST",
  "news": [
   {
    "id": "20261216-market",
@@ -245,7 +245,7 @@
    "id": "20261214-g20-trump-xi",
    "market": "US",
    "date": "2026-12-17",
-   "order": 9,
+   "order": 10,
    "time": "12/17 중국 상무부 발표",
    "category": "정책·지정학",
    "importance": 3,
@@ -844,7 +844,7 @@
    "id": "20261216-lutnick-export",
    "market": "US",
    "date": "2026-12-17",
-   "order": 8,
+   "order": 9,
    "time": "12/17 상원 청문회",
    "category": "주요 발언",
    "importance": 3,
@@ -1176,7 +1176,7 @@
    "id": "20261214-global-cb-week",
    "market": "US",
    "date": "2026-12-17",
-   "order": 7,
+   "order": 8,
    "time": "12/17 결정",
    "category": "연준·금리",
    "importance": 3,
@@ -1791,50 +1791,57 @@
    "market": "US",
    "date": "2026-12-17",
    "order": 1,
-   "time": "12/17 09:35 ET",
+   "time": "12/17 장 마감",
    "category": "시황",
    "importance": 3,
    "korea": true,
-   "source": "JBizNews",
-   "url": "https://jbiznews.com/nasdaq-jumps-1-84-at-the-open-as-chip-stocks-rally/",
-   "title_en": "Nasdaq Jumps 1.84% at the Open as Chip Stocks Rally",
-   "title_ko": "개장 직후 나스닥 2% 상승… 엔비디아 7%대 급등 등 반도체 이틀째 강세",
-   "summary_ko": "17일 개장 5분 뒤 나스닥은 2.00% 오른 23,917.66, S&P 500은 1.43% 오른 7,073.49를 기록했습니다. 반도체주가 이틀째 상승을 이끌고 있습니다.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+   "title_en": "Stocks close sharply higher: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+   "title_ko": "반도체 폭등에 S&P 500 3.2%·나스닥 4.1% 급등… 필라델피아 반도체지수 8.7% 뛰어",
+   "summary_ko": "17일 S&P 500은 3.19% 오른 7,196.60, 나스닥은 4.14% 오른 24,420.18에 마감했습니다. 다우는 1,057포인트(2.21%) 올랐고 반도체주가 상승을 이끌었습니다.",
    "detail_ko": [
-    "오전 9시 35분(현지) 기준 다우지수는 0.72% 오른 48,261.98입니다. 장 초반 수치여서 마감까지 달라질 수 있습니다.",
-    "개장 초 엔비디아는 7.04% 오른 131.96달러, 고급마이크로디바이스(AMD)는 6.16% 오른 482.44달러에 거래됐습니다. 이날 장 마감 후 실적을 내는 마이크론은 2.35% 올랐습니다.",
-    "앤트로픽이 약 170억 달러 규모의 자금을 조달해 엔비디아 칩을 사는 방안을 협의한다는 보도가 나왔습니다. 1월물 서부텍사스산원유(WTI)는 3.48% 오른 81.07달러로, 유가 상승은 부담 요인입니다."
+    "다우지수는 48,973.79로 2.21%, 러셀2000은 2,667.86으로 2.34% 올랐습니다. 변동성지수(VIX)는 14.26% 내린 20.38이었습니다.",
+    "필라델피아반도체지수(SOX)가 8.65% 급등했습니다. 엔비디아는 11.75% 오른 137.77달러, AMD는 11.6% 오른 507.18달러, 브로드컴은 7.87% 올랐습니다. 마이크론은 7.24% 오른 859.81달러에 마감했습니다.",
+    "반도체 급등은 러트닉 상무장관의 상원 청문회 발언과 중국 대상 칩 수출 통제 방향에 대한 기대가 겹친 결과로 해석됩니다. 신규 실업수당 청구가 18만1천 건으로 낮게 나온 점도 경기 부담을 덜었습니다.",
+    "장 마감 직후 마이크론은 기록적 실적을 내놓았지만 시간외에서 약 6% 내렸습니다. 이번 마감 수치는 매체 집계이며 확정치와 약간 다를 수 있습니다."
    ],
-   "impact_ko": "반도체 반등이 지수를 끌어올리고 있지만, 마감 후 마이크론 실적과 유가·금리 흐름이 지속 여부를 가를 수 있습니다.",
+   "impact_ko": "지난 이틀간의 낙폭을 반도체가 단숨에 만회했지만, 마이크론 시간외 약세가 보여주듯 '호실적에도 매도'가 나올 수 있는 국면입니다. 다음 날 반도체 상승의 지속 여부가 관건입니다.",
    "tickers": [
     "S&P 500",
     "나스닥",
     "다우",
+    "SOX",
     "NVDA",
     "AMD",
+    "AVGO",
     "MU",
-    "코스피",
-    "원/달러 환율"
+    "VIX"
    ],
    "terms": [
+    {
+     "abbr": "VIX",
+     "en": "CBOE Volatility Index",
+     "ko": "변동성지수(공포지수)"
+    },
+    {
+     "abbr": "SOX",
+     "en": "Philadelphia Semiconductor Index",
+     "ko": "필라델피아 반도체지수"
+    },
     {
      "abbr": "AMD",
      "en": "Advanced Micro Devices",
      "ko": "미국 반도체 기업"
-    },
-    {
-     "abbr": "WTI",
-     "en": "West Texas Intermediate",
-     "ko": "서부텍사스산원유"
     }
    ],
-   "korea_ko": "17일 코스피는 2.26% 오른 5,153.66에 마감했고 삼성전자(+2.87%)와 SK하이닉스(+4.08%)가 상승을 이끌었습니다. 원/달러 환율은 5.2원 내린 1,344.8원이었고, 외국인은 코스피에서 4,830억 원을 순매도했습니다."
+   "korea_ko": "17일 코스피는 2.26% 오른 5,153.66에 마감했고 삼성전자(+2.87%)와 SK하이닉스(+4.08%)가 상승을 이끌었습니다. 미국 반도체 급등이 18일 한국 반도체주에 추가 호재가 될 수 있으나, 마이크론 시간외 하락은 차익실현 압력 요인입니다."
   },
   {
    "id": "20261217-jobless-claims",
    "market": "US",
    "date": "2026-12-17",
-   "order": 2,
+   "order": 3,
    "time": "12/17 08:30 ET",
    "category": "경제지표",
    "importance": 2,
@@ -1861,7 +1868,7 @@
    "id": "20261217-housing",
    "market": "US",
    "date": "2026-12-17",
-   "order": 3,
+   "order": 4,
    "time": "12/17 08:30·10:00 ET",
    "category": "경제지표",
    "importance": 2,
@@ -1921,7 +1928,7 @@
    "id": "20261217-china-memory",
    "market": "US",
    "date": "2026-12-17",
-   "order": 4,
+   "order": 5,
    "time": "12/17 보도",
    "category": "AI·반도체",
    "importance": 3,
@@ -2011,7 +2018,7 @@
    "id": "20261217-accenture",
    "market": "US",
    "date": "2026-12-17",
-   "order": 5,
+   "order": 6,
    "time": "12/17 개장 전",
    "category": "기업·실적",
    "importance": 2,
@@ -2047,7 +2054,7 @@
    "id": "20261217-moderna",
    "market": "US",
    "date": "2026-12-17",
-   "order": 6,
+   "order": 7,
    "time": "12/17 개장 전",
    "category": "기업·실적",
    "importance": 2,
@@ -2072,6 +2079,80 @@
      "abbr": "mRNA",
      "en": "messenger Ribonucleic Acid",
      "ko": "메신저 리보핵산"
+    }
+   ]
+  },
+  {
+   "id": "20261217-micron-results",
+   "market": "US",
+   "date": "2026-12-17",
+   "order": 2,
+   "time": "12/17 장 마감 후",
+   "category": "기업·실적",
+   "importance": 3,
+   "korea": true,
+   "source": "Micron Technology",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+   "title_en": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+   "title_ko": "마이크론, 분기 매출 636억 달러로 사상 최대… 다음 분기 680억 달러 전망에도 시간외 6% 하락",
+   "summary_ko": "마이크론이 2027 회계연도 1분기 매출 636억 1천만 달러, 매출총이익률 약 87%의 기록적 실적을 냈습니다. 다음 분기 매출은 680억 달러 안팎을 제시했지만 주가는 시간외에서 약 6% 내렸습니다.",
+   "detail_ko": [
+    "12월 3일 끝난 분기 매출은 직전 분기(542억 달러)보다 늘었고 1년 전(136억 달러)의 4배를 넘었습니다. 비일반회계기준(non-GAAP) 주당순이익은 39.93달러, 매출총이익률은 87.0%입니다.",
+    "영업현금흐름은 482억 달러, 설비투자(순)는 117억 달러였고 현금·투자자산은 1,191억 달러입니다. 분기 배당은 주당 0.15달러이며 자사주 매입 한도를 360억 달러 늘렸습니다.",
+    "2분기 가이던스는 매출 680억 달러(±15억 달러), 매출총이익률 약 87%, 비일반회계기준 주당순이익 43.50달러(±1달러)입니다. 산제이 메로트라 최고경영자는 \"2분기도 또 한 번의 기록적 분기\"를 예상한다고 밝혔습니다.",
+    "정규장에서 마이크론은 7.24% 오른 859.81달러로 마감했으나 시간외에는 810달러 안팎으로 내렸습니다. 기대치가 이미 높게 반영됐다는 해석이 나옵니다."
+   ],
+   "impact_ko": "AI 메모리 호황이 수치로 확인됐지만 주가는 이미 많이 올라 '실적 발표 후 차익실현' 우려가 있습니다. 18일 반도체 전반의 방향을 가를 변수입니다.",
+   "korea_ko": "삼성전자·SK하이닉스의 메모리 가격과 이익 전망에 직접 연결되는 실적입니다. 마이크론 시간외 약세가 이어지면 18일 한국 반도체주도 차익실현 압력을 받을 수 있습니다.",
+   "tickers": [
+    "MU",
+    "삼성전자",
+    "SK하이닉스",
+    "NVDA",
+    "SOX"
+   ],
+   "terms": [
+    {
+     "abbr": "GAAP",
+     "en": "Generally Accepted Accounting Principles",
+     "ko": "일반회계기준"
+    },
+    {
+     "abbr": "EPS",
+     "en": "Earnings Per Share",
+     "ko": "주당순이익"
+    }
+   ]
+  },
+  {
+   "id": "20261217-nike-q2",
+   "market": "US",
+   "date": "2026-12-17",
+   "order": 11,
+   "time": "12/17 장 마감 후",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "Nike",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+   "title_en": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results",
+   "title_ko": "나이키, 분기 매출 11% 감소·중화권 29% 급감… 연간 전망은 유지, 시간외 2% 하락",
+   "summary_ko": "나이키의 2027 회계연도 2분기 매출은 11% 줄어든 110억 2천만 달러로 예상치(111억 달러)에 못 미쳤습니다. 주가는 시간외에서 2.2% 내렸습니다.",
+   "detail_ko": [
+    "주당순이익(EPS)은 0.37달러로 1년 전 0.53달러에서 줄었고 시장 예상치 0.39달러를 밑돌았습니다. 다만 예상치는 조정 기준이어서 직접 비교에는 한계가 있습니다.",
+    "대중화권(그레이터 차이나) 매출은 29% 줄어든 10억 1천만 달러였고, 현지 소매업체 대상 판매는 39% 감소했습니다. 네 개 지역 모두 매출이 줄었습니다.",
+    "회사는 연간 전망을 유지했습니다. 매출은 한 자릿수 후반 감소, 조정 영업이익률은 약 6%, 조정 EPS는 1.15~1.35달러입니다.",
+    "주가는 정규장에서 1.3% 올라 34.01달러로 마감했으나 시간외에 33.27달러로 내렸습니다."
+   ],
+   "impact_ko": "소비재 중 중국 수요 부진과 회복 지연이 재확인됐습니다. 연간 전망 유지는 추가 악화 우려를 일부 덜어줍니다.",
+   "tickers": [
+    "NKE"
+   ],
+   "terms": [
+    {
+     "abbr": "EPS",
+     "en": "Earnings Per Share",
+     "ko": "주당순이익"
     }
    ]
   }
