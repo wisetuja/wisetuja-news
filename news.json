@@ -1,6 +1,233 @@
 {
- "updated_ko": "2026.12.19 (토) 07:06 KST",
+ "updated_ko": "2026.12.22 (화) 00:10 KST",
  "news": [
+  {
+   "id": "20261221-premarket",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 1,
+   "time": "12/21 개장 전",
+   "category": "시황",
+   "importance": 3,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "title_en": "Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week",
+   "title_ko": "크리스마스 주간 개장 전 선물 0.4~0.5% 상승… 10년물 금리 5% 육박, 유가는 80달러대",
+   "summary_ko": "뉴욕증시 선물이 크리스마스 연휴 주간 첫날 0.4~0.5% 올랐고, 10년물 국채금리는 약 4.98%를 가리켰습니다.",
+   "detail_ko": [
+    "개장 전 S&P 500 선물은 약 0.5%, 다우 선물은 약 0.4~0.5%, 나스닥 100 선물은 약 0.4% 올랐습니다. 지난주 3대 지수는 모두 상승 마감했습니다.",
+    "10년물 국채금리는 약 4.98%, 2년물은 약 4.81%이고, 시카고상품거래소(CME) 페드워치는 1월 회의 뒤 추가 금리 인상 확률을 약 83%로 반영했습니다. 서부텍사스산원유(WTI)는 80달러 안팎, 금은 온스당 약 3,650달러입니다.",
+    "이번 주는 22일 소비자신뢰지수, 23일 11월 개인소비지출(PCE) 물가와 3분기 국내총생산(GDP) 확정치가 핵심이며, 24일은 조기 폐장합니다.",
+    "※ 이 항목은 개장 전 수치 기준이며 장 마감 회차에 종가로 갱신합니다."
+   ],
+   "impact_ko": "금리가 5% 가까이 머문 가운데 PCE 결과가 연준 추가 인상 기대를 좌우할 전망입니다.",
+   "korea_ko": "미 장기금리 상승은 원/달러 환율과 외국인 수급에 부담이 될 수 있으나, 반도체 반등이 이어지면 코스피 하방은 제한될 수 있습니다.",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "DIA",
+    "US10Y",
+    "VIX"
+   ],
+   "terms": [
+    {
+     "abbr": "PCE",
+     "en": "Personal Consumption Expenditures",
+     "ko": "개인소비지출 물가지수"
+    },
+    {
+     "abbr": "GDP",
+     "en": "Gross Domestic Product",
+     "ko": "국내총생산"
+    },
+    {
+     "abbr": "CME",
+     "en": "Chicago Mercantile Exchange",
+     "ko": "시카고상품거래소"
+    },
+    {
+     "abbr": "WTI",
+     "en": "West Texas Intermediate",
+     "ko": "서부텍사스산원유"
+    }
+   ]
+  },
+  {
+   "id": "20261221-senate-chips",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 2,
+   "time": "12/20~21 (일)",
+   "category": "정책·지정학",
+   "importance": 3,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "title_en": "Senate votes to tighten AI chip export controls to China",
+   "title_ko": "미 상원, 대중 첨단 반도체 수출통제 강화 패키지 통과… 하원 신속 처리 예상",
+   "summary_ko": "미 상원이 일요일 중국향 첨단 AI 반도체 수출통제를 강화하는 패키지를 통과시켰고, 하원이 곧 처리할 전망입니다.",
+   "detail_ko": [
+    "보도에 따르면 상원은 20일(일) 첨단 칩 대중 수출통제를 조이는 법안 패키지를 가결했으며, 엔비디아 젠슨 황 CEO를 둘러싼 논란 이후 속도가 붙었습니다.",
+    "개장 전 반도체 장비주는 램리서치 -1.8%, KLA -1.6%, 어플라이드머티어리얼즈 -1.4% 등 약세를, 엔비디아는 1~2%대 강세를 보였습니다.",
+    "시장은 대체로 담담하게 받아들이는 분위기지만, 최종 법안 문구에 따라 장비·칩 업체의 중국 매출이 달라질 수 있습니다."
+   ],
+   "impact_ko": "중국 매출 비중이 큰 반도체 장비주에 규제 부담이 커졌습니다.",
+   "korea_ko": "삼성전자·SK하이닉스 등 한국 업체의 대중 장비·메모리 거래와 중국 내 공장 운영에도 규제 확대 여파가 미칠 수 있어 최종 법안 내용이 중요합니다.",
+   "tickers": [
+    "NVDA",
+    "LRCX",
+    "KLAC",
+    "AMAT"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
+  },
+  {
+   "id": "20261221-trump-rate-cut",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 3,
+   "time": "12/20 (일)",
+   "category": "주요 발언",
+   "importance": 2,
+   "korea": true,
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
+   "title_en": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut",
+   "title_ko": "트럼프 '연준, 금리 3%p 내리면 10년간 20조 달러 효과'… 인상 직후 인하 압박",
+   "summary_ko": "트럼프 대통령이 일요일 SNS에 연준이 금리를 3%포인트 내리면 10년간 20조 달러의 효과가 난다는 그래픽을 올렸습니다.",
+   "detail_ko": [
+    "트럼프 대통령은 20일(일) 트루스소셜에 금리를 3%포인트 인하하면 연 2조 달러, 10년간 20조 달러의 이익이 생긴다는 그래픽을 게시했습니다. 산출 근거는 제시되지 않았습니다.",
+    "연준은 이달 기준금리를 0.25%p 올려 상단 4.25%가 된 상태이며, 이번 게시물에 대한 연준 인사의 공식 반응은 확인되지 않았습니다.",
+    "CME 페드워치는 1월 회의 뒤 추가 인상 확률을 80%대로 반영하고 있어 시장 기대와는 큰 간극이 있습니다."
+   ],
+   "impact_ko": "금리 인하 압박이 이어지지만 시장은 오히려 추가 인상 쪽에 베팅하고 있습니다.",
+   "korea_ko": "미국 금리 경로 불확실성은 원/달러 환율 변동성 요인입니다.",
+   "tickers": [
+    "FED",
+    "US10Y"
+   ],
+   "terms": [
+    {
+     "abbr": "CME",
+     "en": "Chicago Mercantile Exchange",
+     "ko": "시카고상품거래소"
+    }
+   ]
+  },
+  {
+   "id": "20261221-oil-mideast",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 4,
+   "time": "12/21 개장 전",
+   "category": "원자재",
+   "importance": 2,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "title_en": "",
+   "title_ko": "이란·후티 공격 확대에 국제유가 상승… 지난주 약 6% 오른 데 이어 80달러대",
+   "summary_ko": "이란의 공격 확대와 후티 반군의 사우디 항구 공격으로 유가가 지난주 약 6% 상승에 이어 오름세입니다.",
+   "detail_ko": [
+    "보도에 따르면 이란이 중동에서 공세를 강화하고 이란 지원 후티 반군이 사우디아라비아 항구를 겨냥하면서 WTI는 약 80~81달러까지 올랐습니다.",
+    "다만 한 달 전보다는 여전히 크게 낮은 수준이어서 항공 등 연료 소비 업종에는 비용 완화 요인이 남아 있습니다."
+   ],
+   "impact_ko": "유가 반등은 인플레이션 우려를 키워 금리 부담으로 이어질 수 있습니다.",
+   "korea_ko": "원유 수입 의존도가 높은 한국은 유가 상승 시 무역수지와 정유·화학·항공 업종 실적에 영향을 받습니다.",
+   "tickers": [
+    "CL=F",
+    "BZ=F"
+   ],
+   "terms": [
+    {
+     "abbr": "WTI",
+     "en": "West Texas Intermediate",
+     "ko": "서부텍사스산원유"
+    }
+   ]
+  },
+  {
+   "id": "20261221-anthropic-ndx",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 5,
+   "time": "12/21 개장 전",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": true,
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
+   "title_en": "",
+   "title_ko": "앤트로픽, 나스닥 100 편입 첫날… 최대 100억 달러대 패시브 매수 예상 속 개장 전 2.9% 하락",
+   "summary_ko": "앤트로픽이 21일 '패스트 엔트리' 규정으로 나스닥 100 지수에 편입됐으나 개장 전 거래에서는 2.9% 내렸습니다.",
+   "detail_ko": [
+    "나스닥 100 편입에 따라 지수 추종 펀드의 자동 매수(패시브 자금)가 유입될 것으로 추정되며, 추정치는 100억 달러 이상(일부 127억 달러)으로 보도됩니다.",
+    "주가는 최근 사상 최고가 부근까지 올랐던 만큼 편입 재료가 선반영됐다는 해석이 가능합니다.",
+    "RBC캐피털마켓은 AI 인프라 투자가 2027년 거품 붕괴로 이어질 수 있다고 경고했습니다."
+   ],
+   "impact_ko": "편입 수급은 일회성이어서 이후 주가 방향은 AI 투자 사이클 기대에 달려 있습니다.",
+   "korea_ko": "AI 인프라 확대 기조는 한국 메모리·전력기기 업체 수요 전망과 직결됩니다.",
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "QQQ"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
+  },
+  {
+   "id": "20261221-week-ahead",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 6,
+   "time": "12/21 (월) 주간",
+   "category": "주간 일정",
+   "importance": 3,
+   "korea": true,
+   "source": "PreMarket Daily",
+   "url": "https://premarketdaily.com/2026/12/20/can-november-pce-settle-the-inflation-debate-after-the-feds-rate-hike/",
+   "title_en": "Week ahead: PCE, Dec 21-27",
+   "title_ko": "이번 주 일정: 23일 PCE·GDP 확정치, 24일 조기 폐장… 연휴 앞 얇은 거래",
+   "summary_ko": "이번 주는 23일 11월 PCE 물가와 3분기 GDP 확정치가 핵심이며 24일은 증시가 조기 폐장합니다.",
+   "detail_ko": [
+    "22일(화) 오전 10시 12월 소비자신뢰지수, 개장 전 페이첵스(PAYX) 실적, KB홈 실적이 예정돼 있습니다.",
+    "23일(수) 오전 8시 30분 11월 PCE 물가(근원 전월 대비 +0.2% 예상, 전년 대비 약 3.75%), 3분기 GDP 확정치, 내구재 주문, 오전 10시 신규주택판매가 발표됩니다.",
+    "24일(목)은 조기 폐장, 25일(금)은 크리스마스로 휴장입니다. 휴장·단축 시간은 거래소 공지로 재확인이 필요합니다.",
+    "연준 인사 공식 연설 일정은 확인되지 않았습니다."
+   ],
+   "impact_ko": "PCE가 예상보다 높으면 추가 금리 인상 기대가 더 커질 수 있습니다.",
+   "korea_ko": "PCE 결과는 한국 시간 23일 밤 원/달러 환율과 24일 코스피에 영향을 줄 수 있습니다.",
+   "tickers": [
+    "PCE",
+    "GDP",
+    "PAYX",
+    "KBH"
+   ],
+   "terms": [
+    {
+     "abbr": "PCE",
+     "en": "Personal Consumption Expenditures",
+     "ko": "개인소비지출 물가지수"
+    },
+    {
+     "abbr": "GDP",
+     "en": "Gross Domestic Product",
+     "ko": "국내총생산"
+    }
+   ]
+  },
   {
    "id": "20261216-market",
    "market": "US",
@@ -1306,112 +1533,6 @@
      "ko": "서부텍사스산 원유"
     }
    ]
-  },
-  {
-   "category": "시황",
-   "date": "2026-12-11",
-   "detail_ko": [
-    "전날 S&P 500이 2.9% 급락한 뒤, 금요일에는 시장이 비교적 단단하게 버텼습니다. 나스닥이 253포인트 올라 23,587.96으로 반등을 이끌었고, 다우는 48,993.88로 소폭 밀렸습니다.",
-    "국제유가가 큰 폭으로 내리면서 항공주가 상승을 주도했고, AI 데이터센터 관련 종목도 안정을 찾았습니다. 국채금리도 다소 내려왔습니다.",
-    "한 주 전체로 보면 S&P 500 -3.2%, 다우 -3.5%, 나스닥 -2.5%, 중소형주 중심의 러셀2000 -4.6%로 크게 밀린 한 주였습니다. 연초 대비 S&P 500 상승률은 3.2%로 줄었습니다."
-   ],
-   "impact_ko": "하루 반등에 그칠지, 바닥을 다지는 흐름이 될지는 이번 주 물가 지표와 마이크론 실적에 달려 있다는 시각이 많습니다.",
-   "importance": 2,
-   "korea": false,
-   "order": 1,
-   "source": "AP / La Nacion",
-   "summary_ko": "S&P 500은 0.3% 오른 7,066.17, 나스닥은 1.1% 상승했지만 다우는 0.3% 하락했습니다. 주간으로는 S&P 500이 3.2%, 러셀2000은 4.6% 떨어졌습니다.",
-   "terms": [],
-   "tickers": [
-    "S&P 500",
-    "나스닥",
-    "다우",
-    "러셀2000"
-   ],
-   "time": "12/11 장 마감",
-   "title_en": "How major US stock indexes fared Friday 12/11/2026",
-   "title_ko": "금요일 뉴욕증시, 폭락 하루 만에 숨 고르기… 나스닥 1.1% 반등",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
-   "id": "20261211-friday-close"
-  },
-  {
-   "category": "원자재",
-   "date": "2026-12-11",
-   "detail_ko": [
-    "미국 하원이 이란과의 교전을 제한하는 결의안을 지지했고, 이스라엘에서는 네타냐후 총리가 물러나고 가디 아이젠코트가 새 총리가 됐습니다. 이 두 소식으로 그동안 유가에 얹혀 있던 전쟁 위험 프리미엄이 상당 부분 걷혔습니다.",
-    "이번 주 초부터 미국 원유·연료 재고가 예상보다 크게 늘고, 미국 원유 생산이 사상 최대를 기록하는 등 공급 과잉 우려도 유가를 누르고 있었습니다.",
-    "중국의 1~11월 원유 수입이 전년보다 14% 줄었다는 소식도 나와, 세계 최대 원유 수입국의 수요가 2025년에 정점을 찍었을 수 있다는 관측을 키웠습니다."
-   ],
-   "impact_ko": "유가 하락은 물가 부담을 덜어 연준의 추가 인상 압력을 다소 낮추는 요인입니다. 항공·운송·소비재에는 호재, 정유·에너지 기업에는 부담입니다.",
-   "importance": 3,
-   "korea": true,
-   "korea_ko": "원유를 전량 수입하는 한국에는 대체로 긍정적입니다. 무역수지와 원화에 우호적이고, 대한항공 등 항공주와 화학 업종 원가에 도움이 됩니다. 반면 정유사(S-Oil 등)는 재고평가 손실 부담이 생길 수 있습니다.",
-   "order": 2,
-   "source": "Reuters",
-   "summary_ko": "브렌트유가 5.9% 내린 배럴당 84.87달러를 기록했습니다. 미 하원의 이란 전쟁 제한 결의안 통과와 이스라엘 총리 교체로 지정학적 프리미엄이 빠졌습니다.",
-   "terms": [
-    {
-     "abbr": "WTI",
-     "en": "West Texas Intermediate",
-     "ko": "서부텍사스산 원유(미국 기준 유가)"
-    }
-   ],
-   "tickers": [
-    "브렌트유",
-    "WTI",
-    "항공주",
-    "XLE"
-   ],
-   "time": "12/11",
-   "title_en": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
-   "title_ko": "국제유가 5% 넘게 급락, 8월 이후 최저… 이란 전쟁 리스크 완화",
-   "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/",
-   "id": "20261211-oil"
-  },
-  {
-   "category": "AI·반도체",
-   "date": "2026-12-11",
-   "detail_ko": [
-    "마이크론은 직전 분기에 자체 가이던스 상단을 넘는 실적을 냈고, 2027~2028년 메모리 시장이 더 빡빡해질 것이라 전망하며 계약 잔고를 약 1,500억 달러로 늘렸습니다.",
-    "그런데도 주가는 그 발표 이후 3분의 1가량 빠졌습니다. 엔비디아를 둘러싼 각종 악재와 AI 투자 자금 조달 우려가 메모리주 전반을 끌어내린 영향이 큽니다.",
-    "이번 회계연도 1분기 실적은 2027년분 AI 메모리 공급 가격이 처음 반영되는 전망을 포함한다는 점에서 주목됩니다. 전문가들은 매출보다 '조정 매출총이익률'이 메모리 가격이 유지되는지를 보여주는 핵심 숫자라고 봅니다.",
-    "발표는 미국 시간 12월 17일 장 마감 후로 예정돼 있습니다(일부 매체는 16일로 표기). 마이크론은 약 683억 달러의 순현금을 보유하고 있습니다."
-   ],
-   "impact_ko": "실적과 2027년 가이던스가 좋으면 'AI 투자 거품' 우려로 무너진 반도체 심리가 되살아날 수 있고, 반대로 마진이 꺾이면 메모리 사이클 정점 논란이 커질 수 있습니다.",
-   "importance": 3,
-   "korea": true,
-   "korea_ko": "한국 증시에 가장 직접적인 이벤트입니다. 마이크론의 HBM·D램 가격과 마진 코멘트는 SK하이닉스·삼성전자의 실적 기대에 그대로 연결되고, 코스피 전체 방향에도 영향을 줍니다.",
-   "order": 3,
-   "source": "Earnings Whispers / Finviz",
-   "summary_ko": "시장은 마이크론이 주당순이익(EPS) 38.28달러, 매출 620억 달러를 낼 것으로 봅니다. 실적은 계속 가이던스를 넘었지만 주가는 지난 실적 발표 이후 약 3분의 1 하락한 상태입니다.",
-   "terms": [
-    {
-     "abbr": "EPS",
-     "en": "Earnings Per Share",
-     "ko": "주당순이익"
-    },
-    {
-     "abbr": "HBM",
-     "en": "High Bandwidth Memory",
-     "ko": "고대역폭 메모리(AI 서버용 고성능 D램)"
-    },
-    {
-     "abbr": "DRAM",
-     "en": "Dynamic Random Access Memory",
-     "ko": "D램, 컴퓨터·서버의 주기억장치 메모리"
-    }
-   ],
-   "tickers": [
-    "MU",
-    "SK하이닉스",
-    "삼성전자",
-    "NVDA"
-   ],
-   "time": "12/11 11:10 ET",
-   "title_en": "Micron's Whisper Sits Above Its Own Guidance As A Battered Stock Tests The Memory Boom",
-   "title_ko": "마이크론 실적 D-데이 앞두고: 실적은 최고, 주가는 3분의 1 증발",
-   "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
-   "id": "20261211-micron-preview"
   },
   {
    "id": "20261216-bessent-fed",
