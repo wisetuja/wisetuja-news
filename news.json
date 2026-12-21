@@ -1,34 +1,36 @@
 {
- "updated_ko": "2026.12.22 (화) 00:10 KST",
+ "updated_ko": "2026.12.22 (화) 07:10 KST",
  "news": [
   {
    "id": "20261221-premarket",
    "market": "US",
    "date": "2026-12-21",
    "order": 1,
-   "time": "12/21 개장 전",
+   "time": "12/21 장 마감",
    "category": "시황",
    "importance": 3,
    "korea": true,
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
-   "title_en": "Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week",
-   "title_ko": "크리스마스 주간 개장 전 선물 0.4~0.5% 상승… 10년물 금리 5% 육박, 유가는 80달러대",
-   "summary_ko": "뉴욕증시 선물이 크리스마스 연휴 주간 첫날 0.4~0.5% 올랐고, 10년물 국채금리는 약 4.98%를 가리켰습니다.",
+   "source": "AP(BNN Bloomberg)",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
+   "title_en": "US stocks roll to another gain and Wall Street's longest winning streak since October",
+   "title_ko": "뉴욕증시 4거래일 연속 상승, 10월 이후 최장… S&P 500 0.7%↑ 7,349, 10년물 금리 5% 돌파",
+   "summary_ko": "S&P 500이 0.7% 올라 7,349.16에 마감하며 4거래일 연속 올랐고, 10년물 국채금리는 5.01%로 5%를 넘어섰습니다.",
    "detail_ko": [
-    "개장 전 S&P 500 선물은 약 0.5%, 다우 선물은 약 0.4~0.5%, 나스닥 100 선물은 약 0.4% 올랐습니다. 지난주 3대 지수는 모두 상승 마감했습니다.",
-    "10년물 국채금리는 약 4.98%, 2년물은 약 4.81%이고, 시카고상품거래소(CME) 페드워치는 1월 회의 뒤 추가 금리 인상 확률을 약 83%로 반영했습니다. 서부텍사스산원유(WTI)는 80달러 안팎, 금은 온스당 약 3,650달러입니다.",
-    "이번 주는 22일 소비자신뢰지수, 23일 11월 개인소비지출(PCE) 물가와 3분기 국내총생산(GDP) 확정치가 핵심이며, 24일은 조기 폐장합니다.",
-    "※ 이 항목은 개장 전 수치 기준이며 장 마감 회차에 종가로 갱신합니다."
+    "21일 S&P 500은 47.83포인트(0.7%) 오른 7,349.16, 다우존스 산업평균은 225.20포인트(0.5%) 오른 49,799.83, 나스닥 종합은 129.10포인트(0.5%) 오른 25,017.28로 마감했습니다. 러셀 2000은 0.3% 오른 2,695.66입니다. S&P 500은 10월 초 기록 대비 6% 이내까지 회복했습니다.",
+    "종목별로는 제너럴모터스(GM)가 7.4% 올라 S&P 500 상승률 1위였고, 캐피털원이 인수하기로 한 카스닷컴은 32% 급등했습니다. 반도체는 엇갈려 브로드컴 2.4%·엔비디아 0.2% 상승, AMD 1.5%·마이크론 0.8% 하락했습니다. 엔비디아는 장중 3.3% 상승과 하락 사이를 오갔습니다.",
+    "10년물 국채금리는 금요일 4.98%에서 5.01%로 올랐고, 브렌트유는 0.7% 오른 배럴당 90.61달러였습니다. 인플레이션은 연준 목표(2%)를 크게 웃돌며, 다수 연준 인사가 내년 최소 두 차례 추가 금리 인상을 예상하는 것으로 전해졌습니다.",
+    "해외에서는 코스피 2.7%, 닛케이225 1.6%, 독일 DAX 1.3% 올랐습니다.",
+    "※ 23일 개인소비지출(PCE) 물가와 3분기 국내총생산(GDP) 확정치를 앞두고 24일은 조기 폐장합니다."
    ],
-   "impact_ko": "금리가 5% 가까이 머문 가운데 PCE 결과가 연준 추가 인상 기대를 좌우할 전망입니다.",
-   "korea_ko": "미 장기금리 상승은 원/달러 환율과 외국인 수급에 부담이 될 수 있으나, 반도체 반등이 이어지면 코스피 하방은 제한될 수 있습니다.",
+   "impact_ko": "금리 5%대에도 지수는 반등을 이어갔지만, 23일 PCE 결과에 따라 추가 인상 기대와 변동성이 커질 수 있습니다.",
+   "korea_ko": "미 증시 훈풍 속에 코스피가 2.7% 올랐으나, 미 10년물 5% 돌파는 원/달러 환율과 외국인 수급에 부담 요인입니다.",
    "tickers": [
     "SPY",
     "QQQ",
     "DIA",
     "US10Y",
-    "VIX"
+    "GM",
+    "NVDA"
    ],
    "terms": [
     {
@@ -50,6 +52,16 @@
      "abbr": "WTI",
      "en": "West Texas Intermediate",
      "ko": "서부텍사스산원유"
+    },
+    {
+     "abbr": "AMD",
+     "en": "Advanced Micro Devices",
+     "ko": "어드밴스트 마이크로 디바이시스"
+    },
+    {
+     "abbr": "Brent",
+     "en": "Brent crude",
+     "ko": "브렌트유(북해산 원유)"
     }
    ]
   },
@@ -70,7 +82,8 @@
    "detail_ko": [
     "보도에 따르면 상원은 20일(일) 첨단 칩 대중 수출통제를 조이는 법안 패키지를 가결했으며, 엔비디아 젠슨 황 CEO를 둘러싼 논란 이후 속도가 붙었습니다.",
     "개장 전 반도체 장비주는 램리서치 -1.8%, KLA -1.6%, 어플라이드머티어리얼즈 -1.4% 등 약세를, 엔비디아는 1~2%대 강세를 보였습니다.",
-    "시장은 대체로 담담하게 받아들이는 분위기지만, 최종 법안 문구에 따라 장비·칩 업체의 중국 매출이 달라질 수 있습니다."
+    "시장은 대체로 담담하게 받아들이는 분위기지만, 최종 법안 문구에 따라 장비·칩 업체의 중국 매출이 달라질 수 있습니다.",
+    "AP는 상원이 주말 사이 적대국으로의 첨단 AI 칩 유출을 막는 법안을 만장일치로 통과시켰다며, 미국 반도체 업계 매출을 제한할 수 있다고 전했습니다. 또 의회가 엔비디아와 젠슨 황 CEO가 중국행 칩 문제로 국가안보를 위협했는지 조사 중입니다. 21일 엔비디아는 0.2% 올라 마감했습니다."
    ],
    "impact_ko": "중국 매출 비중이 큰 반도체 장비주에 규제 부담이 커졌습니다.",
    "korea_ko": "삼성전자·SK하이닉스 등 한국 업체의 대중 장비·메모리 거래와 중국 내 공장 운영에도 규제 확대 여파가 미칠 수 있어 최종 법안 내용이 중요합니다.",
@@ -126,20 +139,21 @@
    "market": "US",
    "date": "2026-12-21",
    "order": 4,
-   "time": "12/21 개장 전",
+   "time": "12/21 장 마감",
    "category": "원자재",
    "importance": 2,
    "korea": true,
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "source": "AP(BNN Bloomberg)",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
    "title_en": "",
-   "title_ko": "이란·후티 공격 확대에 국제유가 상승… 지난주 약 6% 오른 데 이어 80달러대",
-   "summary_ko": "이란의 공격 확대와 후티 반군의 사우디 항구 공격으로 유가가 지난주 약 6% 상승에 이어 오름세입니다.",
+   "title_ko": "이란·후티 공격 확대 속 브렌트유 0.7%↑ 배럴당 90.61달러… 지난주 약 6% 상승 이어가",
+   "summary_ko": "브렌트유가 21일 0.7% 올라 배럴당 90.61달러로 마감하며 지난주 약 6% 상승분에 더했습니다.",
    "detail_ko": [
     "보도에 따르면 이란이 중동에서 공세를 강화하고 이란 지원 후티 반군이 사우디아라비아 항구를 겨냥하면서 WTI는 약 80~81달러까지 올랐습니다.",
-    "다만 한 달 전보다는 여전히 크게 낮은 수준이어서 항공 등 연료 소비 업종에는 비용 완화 요인이 남아 있습니다."
+    "다만 한 달 전보다는 여전히 크게 낮은 수준이어서 항공 등 연료 소비 업종에는 비용 완화 요인이 남아 있습니다.",
+    "AP는 21일 브렌트유 종가를 90.61달러(+0.7%)로 전했습니다. 개장 전 기준 WTI는 80달러 안팎이었습니다."
    ],
-   "impact_ko": "유가 반등은 인플레이션 우려를 키워 금리 부담으로 이어질 수 있습니다.",
+   "impact_ko": "유가 반등은 인플레이션 우려를 키워 10년물 5% 돌파 등 금리 부담으로 이어질 수 있습니다.",
    "korea_ko": "원유 수입 의존도가 높은 한국은 유가 상승 시 무역수지와 정유·화학·항공 업종 실적에 영향을 받습니다.",
    "tickers": [
     "CL=F",
@@ -150,6 +164,11 @@
      "abbr": "WTI",
      "en": "West Texas Intermediate",
      "ko": "서부텍사스산원유"
+    },
+    {
+     "abbr": "Brent",
+     "en": "Brent crude",
+     "ko": "브렌트유(북해산 원유)"
     }
    ]
   },
@@ -158,32 +177,37 @@
    "market": "US",
    "date": "2026-12-21",
    "order": 5,
-   "time": "12/21 개장 전",
+   "time": "12/21 장 마감",
    "category": "AI·반도체",
    "importance": 2,
    "korea": true,
-   "source": "Benzinga",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
-   "title_en": "",
-   "title_ko": "앤트로픽, 나스닥 100 편입 첫날… 최대 100억 달러대 패시브 매수 예상 속 개장 전 2.9% 하락",
-   "summary_ko": "앤트로픽이 21일 '패스트 엔트리' 규정으로 나스닥 100 지수에 편입됐으나 개장 전 거래에서는 2.9% 내렸습니다.",
+   "source": "AP(BNN Bloomberg)·Motley Fool",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
+   "title_en": "Why Anthropic Stock Is Down Today",
+   "title_ko": "앤트로픽, 나스닥 100 편입 첫날 4.2% 하락… 6거래일 연속 상승 마감, 지수 매수는 이미 선반영",
+   "summary_ko": "앤트로픽이 나스닥 100 편입 첫날 4.2% 내려 6거래일 연속 상승이 끝났습니다. 장중 낙폭은 8%에 가까웠습니다.",
    "detail_ko": [
-    "나스닥 100 편입에 따라 지수 추종 펀드의 자동 매수(패시브 자금)가 유입될 것으로 추정되며, 추정치는 100억 달러 이상(일부 127억 달러)으로 보도됩니다.",
-    "주가는 최근 사상 최고가 부근까지 올랐던 만큼 편입 재료가 선반영됐다는 해석이 가능합니다.",
-    "RBC캐피털마켓은 AI 인프라 투자가 2027년 거품 붕괴로 이어질 수 있다고 경고했습니다."
+    "AP에 따르면 앤트로픽(ANT)은 나스닥 100 편입 첫 거래일인 21일 4.2% 하락해 약 148.5달러로 마감했습니다. 금요일에는 13% 급등해 사상 최고가 155.07달러를 찍었습니다.",
+    "장중에는 저가 136.66달러, 한때 8% 가까이 밀렸습니다. 모틀리풀은 지수 추종 펀드가 금요일 종가까지 사야 했던 물량(120억 달러 이상)이 이미 소화돼 '재료 소멸 후 매도'가 나온 것으로 풀이했습니다. JP모건은 패시브 매수 규모를 약 190억 달러로 상향 추정했습니다.",
+    "나스닥 100에서는 코어위브가 빠졌습니다. 최대 3억 300만 주가 1월 5일부터 매도 가능해지고 1월 19일, 2월 2일에도 추가 물량이 풀릴 예정입니다. 첫 상장사 실적 발표일은 정해지지 않았습니다."
    ],
-   "impact_ko": "편입 수급은 일회성이어서 이후 주가 방향은 AI 투자 사이클 기대에 달려 있습니다.",
+   "impact_ko": "편입에 따른 일회성 수급이 끝나 주가는 AI 투자 기대와 1월 보호예수 해제 물량에 더 민감해질 전망입니다.",
    "korea_ko": "AI 인프라 확대 기조는 한국 메모리·전력기기 업체 수요 전망과 직결됩니다.",
    "tickers": [
     "ANT",
-    "NVDA",
-    "QQQ"
+    "QQQ",
+    "CRWV"
    ],
    "terms": [
     {
      "abbr": "AI",
      "en": "Artificial Intelligence",
      "ko": "인공지능"
+    },
+    {
+     "abbr": "ANT",
+     "en": "Anthropic (Nasdaq ticker)",
+     "ko": "앤트로픽 종목코드"
     }
    ]
   },
@@ -2389,6 +2413,141 @@
     "AI 투자로 인한 가격 압력이 AI 관련 업종 밖으로 번졌다는 진단도 나왔습니다. 인터뷰 장소와 세부 발언은 원문 확인이 어려워 요약만 담았습니다."
    ],
    "impact_ko": "AI 호황이 물가와 금리 인상의 변수로 지목돼 AI주 밸류에이션과 금리 경로의 연결 고리가 부각됩니다."
+  },
+  {
+   "id": "20261221-gm",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 7,
+   "time": "12/21 장 마감",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "Around Prague",
+   "url": "https://aroundprague.cz/en/news/us/why-is-gm-stock-up-today-shares-jump-7-4-to-91-43-on-brazil-plant-investment",
+   "title_en": "Why Is GM Stock Up Today? Shares Jump 7.4% to $91.43 on Brazil Plant Investment",
+   "title_ko": "GM 7.4% 급등해 91.43달러 마감… 4거래일 연속 상승, 나스닥 100 편입",
+   "summary_ko": "제너럴모터스(GM)가 7.4% 올라 91.43달러로 마감하며 S&P 500 상승률 1위를 기록했습니다.",
+   "detail_ko": [
+    "GM은 금요일 종가 85.10달러에서 6.33달러 올라 91.43달러로 마감했고, 장중 범위는 86.38~92.00달러, 52주 최고가는 93.70달러입니다. AP는 4거래일 연속 상승이며 나스닥 100에 편입됐다고 전했습니다.",
+    "한 보도는 GM이 브라질 공장 인수에 14억 헤알을 투입하기로 했다는 내용을 상승 배경으로 제시했지만, 해당 매체도 이 이유를 독립적으로 확인하지는 못했다고 밝혔습니다. 상승폭이 시장 전체 흐름보다 훨씬 커 종목 고유 요인이 작용한 것으로 보입니다.",
+    "전기차 전환 비용과 소비자 신용 여건 변화는 여전히 자동차업계의 부담입니다."
+   ],
+   "impact_ko": "개별 호재와 지수 편입 수급이 겹친 상승으로, 자동차주 전반으로 확산될지는 불투명합니다.",
+   "korea_ko": "",
+   "tickers": [
+    "GM"
+   ],
+   "terms": [
+    {
+     "abbr": "EV",
+     "en": "Electric Vehicle",
+     "ko": "전기차"
+    }
+   ]
+  },
+  {
+   "id": "20261221-carscom",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 8,
+   "time": "12/21 발표",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "Capital One(SEC 제출 보도자료)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+   "title_en": "Capital One to acquire Cars.com",
+   "title_ko": "캐피털원, 카스닷컴을 주당 17달러 현금 인수… 카스닷컴 32% 급등",
+   "summary_ko": "캐피털원이 온라인 자동차 장터 카스닷컴을 약 9억 9,300만 달러에 인수하기로 해 카스닷컴 주가가 32% 뛰었습니다.",
+   "detail_ko": [
+    "캐피털원은 카스닷컴을 주당 17달러 현금, 지분가치 약 9억 9,300만 달러에 인수하기로 했습니다. 자회사가 공개매수를 진행하고 이후 잔여 지분은 합병으로 정리합니다.",
+    "회사는 자사 자동차금융 도구와 카스닷컴의 소비자 트래픽·딜러 소프트웨어를 결합해, 구매자가 일찍 금융 조건을 확인하고 딜러는 사전 승인된 고객을 받게 한다는 구상입니다.",
+    "카스닷컴 이사회는 만장일치로 승인했고, 거래는 2027년 1분기 마무리가 목표입니다. 미국 반독점 대기 기간 종료와 캐나다 경쟁법 승인, 과반 주주의 응모가 조건입니다. 21일 캐피털원은 0.3% 내렸습니다."
+   ],
+   "impact_ko": "대형 카드·자동차 대출사의 플랫폼 인수 사례로, 자동차 금융 경쟁 구도에 영향을 줄 수 있습니다.",
+   "korea_ko": "",
+   "tickers": [
+    "CARS",
+    "COF"
+   ],
+   "terms": [
+    {
+     "abbr": "HSR",
+     "en": "Hart-Scott-Rodino Act",
+     "ko": "하트·스콧·로디노 반독점법"
+    }
+   ]
+  },
+  {
+   "id": "20261221-vistra-nuclear",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 9,
+   "time": "12/21 장중",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "AP(BNN Bloomberg)",
+   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
+   "title_en": "US stocks roll to another gain and Wall Street's longest winning streak since October",
+   "title_ko": "비스트라, 펜실베이니아 원전 증설 검토… 비스트라 6.5%·엑스에너지 9.3% 상승",
+   "summary_ko": "비스트라가 쇼핑포트 발전소에 원자력을 추가하는 방안을 검토한다고 밝혀 비스트라와 엑스에너지가 올랐습니다.",
+   "detail_ko": [
+    "AP에 따르면 전력회사 비스트라는 펜실베이니아주 쇼핑포트 발전소에 원자력 발전을 추가하는 방안을 연구 중이라고 밝혔고, 이 전력은 아마존에 공급될 수 있다고 전해졌습니다.",
+    "이 소식에 비스트라는 6.5%, 소형모듈원전(SMR) 업체 엑스에너지는 9.3% 올랐습니다. 아마존은 엑스에너지의 투자자이기도 합니다."
+   ],
+   "impact_ko": "AI 데이터센터 전력 수요가 원전 관련주 상승 재료로 이어지는 흐름이 이어졌습니다.",
+   "korea_ko": "",
+   "tickers": [
+    "VST",
+    "AMZN"
+   ],
+   "terms": [
+    {
+     "abbr": "SMR",
+     "en": "Small Modular Reactor",
+     "ko": "소형모듈원자로"
+    }
+   ]
+  },
+  {
+   "id": "20261221-trump-iran-ndaa",
+   "market": "US",
+   "date": "2026-12-21",
+   "order": 10,
+   "time": "12/21 트루스소셜",
+   "category": "주요 발언",
+   "importance": 2,
+   "korea": true,
+   "source": "The National",
+   "url": "https://thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat",
+   "title_en": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
+   "title_ko": "트럼프 '이란은 지고 있고 항복하려 필사적'… 국방수권법은 상원 표결서 4표 모자라",
+   "summary_ko": "트럼프 대통령이 21일 이란이 항복을 원한다고 주장했고, 국방수권법은 20일 상원 절차 표결에서 60표에 4표 모자랐습니다.",
+   "detail_ko": [
+    "트럼프 대통령은 21일 트루스소셜 글 두 건에서 이란이 '크게 지고 있으며 항복하려 필사적'이라고 밝히고, 민주당의 국방 법안 반대가 미국인 사상자를 낳는다고 주장했습니다.",
+    "상원은 20일(일) 약 1조 1,500억 달러 규모 국방수권법(NDAA) 진행 표결에서 찬성 56, 반대 42로 필요한 60표에 못 미쳤습니다. 1월 1일까지 통과되지 않으면 65년 만의 첫 불발입니다. 임시예산으로 국방부는 3월 19일까지 자금이 확보돼 당장의 영향은 제한적입니다.",
+    "미국은 이스라엘과 함께 2월 28일 이란과 전쟁을 시작했습니다. 대통령은 앞서 타결이 임박했다고 여러 차례 밝혔으며, 전쟁 비용과 장기화에 대해 샌더스 상원의원 등은 반대 입장을 냈습니다. 상원은 같은 날 외국정보감시법(FISA) 702조 재승인안도 73대 25로 처리했습니다."
+   ],
+   "impact_ko": "중동 갈등이 길어질수록 유가와 물가·금리 부담이 이어질 수 있고, 국방예산 불확실성은 방산주에 변수입니다.",
+   "korea_ko": "중동 불안이 이어지면 유가와 원/달러 환율 변동성이 한국 수입물가와 정유·항공 업종에 부담이 될 수 있습니다.",
+   "tickers": [
+    "ITA",
+    "CL=F"
+   ],
+   "terms": [
+    {
+     "abbr": "NDAA",
+     "en": "National Defense Authorization Act",
+     "ko": "국방수권법"
+    },
+    {
+     "abbr": "FISA",
+     "en": "Foreign Intelligence Surveillance Act",
+     "ko": "외국정보감시법"
+    }
+   ]
   }
  ]
 }
