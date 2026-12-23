@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.24 (목) 00:10 KST",
+ "updated_ko": "2026.12.24 (목) 07:10 KST",
  "news": [
   {
    "id": "20261223-pce-nov",
@@ -98,53 +98,56 @@
    "market": "US",
    "date": "2026-12-23",
    "order": 3,
-   "time": "12/23 09:40 ET",
+   "time": "12/23 장 마감",
    "category": "시황",
-   "importance": 2,
+   "importance": 3,
    "korea": true,
-   "source": "Unusual Whales",
-   "url": "https://unusualwhales.com/news/november-pce-prices-slow-core-annual-rate-rises-2026-12-23",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
    "title_en": "",
-   "title_ko": "PCE 발표 뒤 보합권 출발… S&P 500 ETF 0.02%↑, 나스닥 100 ETF 0.04%↓",
-   "summary_ko": "개장 직후 지수 ETF는 전일 종가 부근에서 등락하며 PCE 발표 직전보다 소폭 낮았습니다.",
+   "title_ko": "엔비디아 4.4% 반등에 나스닥 1.1%↑·S&P 500 0.8%↑… 다우 5만 선 회복",
+   "summary_ko": "23일 S&P 500은 7,378.44(+0.8%), 나스닥 25,028.96(+1.1%), 다우 50,106.46(+0.7%)으로 마감했습니다.",
    "detail_ko": [
-    "오전 9시 40분(미 동부시간) 기준 S&P 500 ETF(SPY)는 728.84달러로 전일 대비 0.02% 올랐고, 나스닥 100 ETF(QQQ)는 0.04% 내렸습니다. 러셀 2000 ETF(IWM)는 0.14% 올랐습니다.",
-    "세 ETF 모두 PCE 발표 직전보다는 0.14~0.18% 낮은 수준이어서, 물가 지표가 지수에는 작지만 부담으로 작용했습니다.",
-    "장기국채 ETF(TLT)는 소폭 올랐으나 10년물 금리는 5%대 초반을 유지하고 있습니다. 24일은 조기 폐장, 25일은 휴장이라 거래가 얇습니다."
+    "S&P 500은 60.37포인트 오른 7,378.44, 나스닥종합은 1.1% 오른 25,028.96, 다우존스는 325.23포인트 오른 50,106.46에 마감해 다시 5만 선 위로 올라왔습니다. 러셀 2000은 0.5% 올랐습니다.",
+    "전날 4.6% 떨어졌던 필라델피아 반도체지수(SOX)가 1.7% 반등했고, 엔비디아는 4.4% 오른 140.81달러로 낙폭 대부분을 만회했습니다. 트럼프 대통령이 중국 대상 칩 수출통제 법안 서명에 신중한 태도를 보인 것이 배경으로 꼽혔습니다.",
+    "항공주(사우스웨스트 +3.8%, 유나이티드 +2.2%)는 유가 하락에 올랐습니다. 변동성지수(VIX)는 17.35에서 15.68로 내렸습니다.",
+    "10년물 국채금리는 5.03%, 2년물은 4.86%로 각각 1bp 올랐습니다. 11월 PCE 물가가 예상보다 높았지만 1월 금리 인상 확률(CME 기준 약 83%)은 이미 상당 부분 반영돼 있었습니다. 24일은 조기 폐장, 25일은 휴장입니다."
    ],
-   "impact_ko": "큰 충격 없이 보합권이지만 5%대 금리와 금리 인상 기대가 상단을 누르고 있어 연말 얇은 거래 속 변동에 유의해야 합니다.",
-   "korea_ko": "미국 증시가 보합권이라 큰 방향성은 없으나 금리·달러 부담은 24일 국내 증시에 변수입니다.",
+   "impact_ko": "반도체 반등과 유가 하락이 지수를 끌어올렸지만 10년물 5%대와 금리 인상 기대가 상단을 누르는 구조는 그대로입니다.",
+   "korea_ko": "엔비디아·반도체 반등은 24일 삼성전자·SK하이닉스에 우호적이나, 높은 미 금리와 칩 법안 불확실성은 부담입니다.",
    "tickers": [
-    "SPY",
-    "QQQ",
-    "IWM",
-    "TLT"
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "SOX",
+    "NVDA",
+    "VIX"
    ],
    "terms": [
     {
-     "abbr": "ETF",
-     "en": "Exchange-Traded Fund",
-     "ko": "상장지수펀드"
+     "abbr": "SOX",
+     "en": "Philadelphia Semiconductor Index",
+     "ko": "필라델피아 반도체지수"
     },
     {
-     "abbr": "SPY",
-     "en": "SPDR S&P 500 ETF",
-     "ko": "S&P 500 추종 ETF"
+     "abbr": "VIX",
+     "en": "CBOE Volatility Index",
+     "ko": "변동성지수"
     },
     {
-     "abbr": "QQQ",
-     "en": "Invesco QQQ Trust",
-     "ko": "나스닥 100 추종 ETF"
+     "abbr": "PCE",
+     "en": "Personal Consumption Expenditures",
+     "ko": "개인소비지출 물가"
     },
     {
-     "abbr": "IWM",
-     "en": "iShares Russell 2000 ETF",
-     "ko": "러셀 2000 추종 ETF"
+     "abbr": "bp",
+     "en": "basis point",
+     "ko": "0.01%포인트"
     },
     {
-     "abbr": "TLT",
-     "en": "iShares 20+ Year Treasury Bond ETF",
-     "ko": "미 장기국채 ETF"
+     "abbr": "CME",
+     "en": "Chicago Mercantile Exchange",
+     "ko": "시카고상품거래소"
     }
    ]
   },
@@ -2108,6 +2111,175 @@
      "ko": "최고경영자"
     }
    ]
+  },
+  {
+   "market": "US",
+   "date": "2026-12-23",
+   "title_en": "",
+   "id": "20261223-china-truce",
+   "order": 4,
+   "time": "12/23 장 마감 후",
+   "category": "정책·지정학",
+   "importance": 3,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html",
+   "title_ko": "미국·중국, 무역휴전 6개월 연장해 2027년 7월 10일까지… 칩 수출통제 법안은 변수",
+   "summary_ko": "베선트 재무장관과 그리어 무역대표부 대표가 휴전을 내년 7월 10일까지 연장한다고 공동 발표했습니다.",
+   "detail_ko": [
+    "미 재무부와 무역대표부(USTR)는 23일 공동 성명에서 기존에 1월 10일 만료 예정이던 미중 무역휴전을 2027년 7월 10일까지 연장한다고 밝혔습니다.",
+    "성명은 연장이 '경제에 불필요한 혼란을 피하면서 핵심 산업을 되살리는 노력을 강화'하게 해 준다고 설명했습니다. 양국은 관세율을 낮게 유지하고 희토류 등 수출 제한을 완화하기로 했다고 전해졌습니다.",
+    "발표는 지난주 트럼프 대통령과 시진핑 주석의 G20 회동 이후 나왔고, 의회가 통과시킨 중국 대상 AI 칩 수출통제 법안을 대통령이 아직 서명하지 않은 상황과 겹쳤습니다. 중국 당국은 이 법안에 '단호한 대응'을 예고한 바 있습니다."
+   ],
+   "impact_ko": "관세 재인상 위험이 내년 여름까지 미뤄져 수출입 기업의 불확실성이 줄지만, 칩 법안이 시행되면 휴전 기조가 흔들릴 수 있습니다.",
+   "korea_ko": "한국의 대중 수출과 반도체·소재 업종에는 관세·희토류 공급 불안이 완화되는 호재입니다. 다만 칩 법안 결과가 한국 반도체 기업에도 영향을 줄 수 있습니다.",
+   "tickers": [
+    "NVDA",
+    "MP",
+    "USDCNH"
+   ],
+   "terms": [
+    {
+     "abbr": "USTR",
+     "en": "United States Trade Representative",
+     "ko": "미국 무역대표부"
+    },
+    {
+     "abbr": "G20",
+     "en": "Group of Twenty",
+     "ko": "주요 20개국"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "date": "2026-12-23",
+   "title_en": "",
+   "id": "20261223-trump-chip-bill",
+   "order": 5,
+   "time": "12/22~23",
+   "category": "주요 발언",
+   "importance": 3,
+   "korea": true,
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially/",
+   "title_ko": "트럼프 '칩 수출통제 법안, 반도체주 크게 떨어뜨릴 수 있다'… 서명 여부는 '지켜보자'",
+   "summary_ko": "트럼프 대통령이 법안이 반도체주를 '아주 크게' 끌어내릴 수 있다고 말해 서명 불확실성이 커졌고 엔비디아는 23일 반등했습니다.",
+   "detail_ko": [
+    "트럼프 대통령은 22일 월스트리트저널(WSJ) 인터뷰에서 중국 대상 칩 수출통제 법안이 반도체주를 '아주 크게' 떨어뜨릴 수 있다고 말했습니다. 마러라고에서 서명 여부를 묻자 '지켜보자'고 답했고, 폴리티코에는 아직 법안을 읽지 않았다고 했습니다.",
+    "'2026 수출통제 현대화법'은 상원 만장일치, 하원 331대0으로 통과됐습니다. 블랙웰 등 최상위 칩은 중국 기업에 수출 허가를 내주지 않고, H200 같은 하위 등급은 의회에 15일 전 통보하면 허가할 수 있게 하며, 최대 민사 벌금을 120만 달러 또는 거래액의 4배로 올립니다.",
+    "22일에는 법안 통과와 S&P의 신용등급 강등이 겹쳐 엔비디아가 4.6%, AMD가 5.8%, 케이던스가 13.9%, 시놉시스가 10.7% 급락했습니다. 23일에는 엔비디아가 4.4% 반등했습니다."
+   ],
+   "impact_ko": "서명·거부 여부에 따라 반도체 업종 변동성이 커질 수 있습니다.",
+   "korea_ko": "삼성전자·SK하이닉스 등 반도체 업종은 중국 수출 규제 방향과 AI 수요 전망의 영향을 받아 24일 국내 증시에서 주목받을 수 있습니다.",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "CDNS",
+    "SNPS"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    },
+    {
+     "abbr": "WSJ",
+     "en": "The Wall Street Journal",
+     "ko": "월스트리트저널"
+    },
+    {
+     "abbr": "S&P",
+     "en": "S&P Global Ratings",
+     "ko": "S&P 글로벌 신용평가"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "date": "2026-12-23",
+   "title_en": "",
+   "id": "20261223-oil-settle",
+   "order": 6,
+   "time": "12/23 장 마감",
+   "category": "원자재",
+   "importance": 2,
+   "korea": true,
+   "source": "Rigzone",
+   "url": "https://rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
+   "title_ko": "트럼프 '이란 즉각 공격 계획 없다'에 WTI 3.6%↓ 81.29달러… 5거래일 상승 마감",
+   "summary_ko": "WTI는 3.6% 내린 배럴당 81.29달러, 브렌트는 3.5% 내린 90.65달러에 마감해 5거래일 연속 상승세가 멈췄습니다.",
+   "detail_ko": [
+    "트럼프 대통령이 이란에 대한 '즉각적인 공격 계획'은 없다고 밝히며 군사 충돌 우려가 일부 가라앉아 유가가 하락했습니다. 다만 향후 군사 행동 가능성은 열어 둔 발언이었습니다.",
+    "이란이 호르무즈 해협 인근 유조선 3척에 추가로 불이 났다고 주장하는 등 공급 불안은 여전합니다. 브렌트유는 올해 약 50% 올라 있습니다.",
+    "미국 원유 재고는 7주 중 6번째로 늘었고, 연말 얇은 거래로 가격 변동폭이 커질 수 있습니다."
+   ],
+   "impact_ko": "유가 하락은 물가 부담을 덜어 주고 항공주에 호재지만, 중동 변수로 되돌림 가능성이 큽니다.",
+   "korea_ko": "유가 하락은 한국의 수입 비용과 항공·정유·화학 업종에 긍정적입니다.",
+   "tickers": [
+    "CL=F",
+    "BZ=F",
+    "XLE"
+   ],
+   "terms": [
+    {
+     "abbr": "WTI",
+     "en": "West Texas Intermediate",
+     "ko": "서부텍사스산원유"
+    }
+   ]
+  },
+  {
+   "market": "US",
+   "date": "2026-12-23",
+   "title_en": "",
+   "id": "20261223-new-home-sales",
+   "order": 7,
+   "time": "12/23 10:00 ET",
+   "category": "경제지표",
+   "importance": 2,
+   "korea": false,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "title_ko": "11월 신규주택 판매 연율 56만2천 채, 1년 전보다 26% 감소",
+   "summary_ko": "11월 신규주택 판매가 계절 조정 연율 56만2천 채로 1년 전보다 26% 줄어 주택시장 냉각이 이어졌습니다.",
+   "detail_ko": [
+    "상무부 집계 11월 신규주택 판매는 연율 56만2천 채였고 전년 동월 대비 26% 감소했습니다.",
+    "높은 주택담보대출 금리가 수요를 누르고 있으며, 앞서 발표된 11월 주택착공 급감과 주택건설사 실적 부진과 같은 흐름입니다."
+   ],
+   "impact_ko": "금리가 높게 유지되는 한 주택 경기는 약세를 이어갈 가능성이 큽니다.",
+   "tickers": [
+    "LEN",
+    "KBH",
+    "DHI"
+   ],
+   "terms": []
+  },
+  {
+   "market": "US",
+   "date": "2026-12-23",
+   "title_en": "",
+   "id": "20261223-anthropic-rebound",
+   "order": 8,
+   "time": "12/23 장 마감",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": false,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "title_ko": "앤트로픽 10.9% 급반등해 152.91달러… 월·화 이틀간 11% 하락분 만회",
+   "summary_ko": "앤트로픽이 나스닥 100 최대 상승 종목으로 10.9% 올랐고 이틀간의 약 11% 하락을 되돌렸습니다.",
+   "detail_ko": [
+    "앤트로픽(ANT)은 15.06달러 오른 152.91달러로 마감했습니다. 21~22일 이틀간 약 11% 내렸던 주가가 반등했습니다.",
+    "보호예수 해제 물량이 15일 최대 3억 300만 주 풀렸고, 1월 5일에 3억 300만 주가 추가로 풀릴 예정이라 수급 부담은 남아 있습니다."
+   ],
+   "impact_ko": "AI 대장주 변동성이 큰 가운데 1월 초 물량 출회가 단기 변수입니다.",
+   "tickers": [
+    "ANT",
+    "NVDA"
+   ],
+   "terms": []
   }
  ]
 }
