@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.30 (수) 00:10 KST",
+ "updated_ko": "2026.12.30 (수) 07:10 KST",
  "news": [
   {
    "id": "20261223-pce-nov",
@@ -1219,39 +1219,47 @@
    "market": "US",
    "date": "2026-12-29",
    "order": 1,
-   "time": "12/29 개장 직후",
+   "time": "12/29 장 마감",
    "category": "시황",
    "importance": 3,
    "korea": true,
-   "source": "Invezz / Reuters 인용",
-   "url": "https://invezz.com/news/2026/12/29/nasdaq-opens-lower-as-chip-export-curbs-rising-treasury-yields-weigh-on-wall-street/",
-   "title_en": "Nasdaq opens lower as chip export curbs, rising Treasury yields weigh on Wall Street",
-   "title_ko": "뉴욕증시 보합권 출발… 칩 수출통제·10년물 5% 재돌파에 나스닥 0.06%↓",
-   "summary_ko": "개장 직후 S&P 500 0.03%↓, 나스닥 0.06%↓, 다우 13포인트↑로 혼조세이며 10년물 금리는 12월 4일 이후 처음 5%를 웃돌았습니다.",
+   "source": "AP·CNBC·TipRanks",
+   "url": "https://tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries",
+   "title_en": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+   "title_ko": "뉴욕증시 이틀 연속 하락 마감… 나스닥 0.6%↓·S&P 500 0.3%↓, 10년물 5.1% 터치에 빅테크 부담",
+   "summary_ko": "29일 S&P 500은 약 0.3%, 나스닥은 약 0.6% 내렸고 다우는 0.1% 안팎 하락에 그쳤습니다. 금리 상승과 AI 투자 수익성 우려로 기술주가 약세였습니다.",
    "detail_ko": [
-    "12월 29일 개장 직후 S&P 500지수는 0.03%, 나스닥종합지수는 0.06% 내렸고 다우지수는 13포인트가량 올랐습니다. 전날(28일)에는 나스닥 0.4%, S&P 500 0.2%, 다우 0.1% 하락했습니다.",
-    "일요일 트럼프 대통령이 중국의 첨단 AI 칩 접근을 제한하는 법안에 서명하지 않고 법으로 발효되게 두겠다고 밝히면서 퀄컴(0.7%↓), 인텔(0.8%↓), AMD(0.4%↓) 등 반도체주가 약세입니다. 필라델피아반도체지수는 올해 38% 넘게 올라 S&P 500(약 8%)을 크게 앞서 있어 차익 실현 부담도 있습니다.",
-    "이번 주는 금요일(1월 1일) 신정 휴장으로 거래가 얇습니다. 산타랠리 구간 S&P 500 수익률은 현재 0.5% 수준이며, 수요일 공개되는 12월 연준 의사록이 다음 변수입니다."
+    "S&P 500은 약 0.3%, 나스닥종합지수는 약 0.6% 하락했고 다우존스산업평균은 0.1% 안팎 내려 이틀 연속 약세로 마감했습니다. S&P 500 종목의 약 58%가 내렸습니다.",
+    "미국 10년물 국채금리는 장중 5.10%대(12월 들어 최고)까지 올랐다가 5.06% 안팎에서 마무리됐습니다. 이날 7년물 입찰 수요가 약했던 점과 AI 투자의 수익성에 대한 의문이 고평가 기술주를 눌렀습니다.",
+    "반도체주는 금요일 시행되는 대중 AI 칩 수출통제법을 앞두고 약했습니다. 필라델피아반도체 대용 ETF(SMH)는 약 1.7% 내렸고 엔비디아 1.2%, 마이크론 4.5% 하락했습니다. 알파벳은 제미나이 모델 코드 유출 소식에 1.6% 내렸습니다.",
+    "반면 사이버보안주(오크타 4.5%↑ 등)와 에너지 업종은 올랐고, 쿠바 공습 여파로 크루즈·항공 등 여행주는 약했습니다. 유가는 WTI가 약 79달러로 1%대 내렸습니다."
    ],
-   "impact_ko": "고금리와 AI 투자 지속성 우려가 겹쳐 연말 얇은 장에서 반도체 중심의 변동성이 커질 수 있습니다.",
-   "korea_ko": "칩 수출통제 법안과 미 금리 상승은 삼성전자·SK하이닉스 등 반도체주와 원/달러 환율에 부담 요인입니다.",
+   "impact_ko": "금리 상승과 칩 규제 이슈가 겹치며 기술주 중심 조정이 이어졌습니다. 30일 공개되는 FOMC 의사록과 연말 수급이 변수입니다.",
+   "korea_ko": "반도체 약세와 금리 부담은 30일 코스피 대형 반도체주에 부담 요인입니다.",
    "tickers": [
     "SPX",
     "IXIC",
     "DJI",
-    "SOX",
+    "NVDA",
+    "MU",
+    "GOOGL",
     "US10Y"
    ],
    "terms": [
     {
-     "abbr": "SOX",
-     "en": "PHLX Semiconductor Index",
-     "ko": "필라델피아반도체지수"
+     "abbr": "ETF",
+     "en": "Exchange-Traded Fund",
+     "ko": "상장지수펀드"
     },
     {
-     "abbr": "AI",
-     "en": "Artificial Intelligence",
-     "ko": "인공지능"
+     "abbr": "FOMC",
+     "en": "Federal Open Market Committee",
+     "ko": "연방공개시장위원회"
+    },
+    {
+     "abbr": "WTI",
+     "en": "West Texas Intermediate",
+     "ko": "서부텍사스산 원유"
     }
    ]
   },
@@ -1260,38 +1268,31 @@
    "market": "US",
    "date": "2026-12-29",
    "order": 2,
-   "time": "12/29 개장 전",
+   "time": "12/29 13:00 ET",
    "category": "연준·금리",
    "importance": 3,
    "korea": true,
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026",
+   "source": "TipRanks·Stock Titan",
+   "url": "https://tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries",
    "title_en": "US Stocks Slip 0.16% as Bond Demand Softens",
-   "title_ko": "2·5년물 국채 입찰 수요 약화… 10년물 5% 안팎 유지, 오늘 7년물 입찰이 시험대",
-   "summary_ko": "전날 2년물·5년물 국채 입찰에서 낙찰금리가 직전보다 크게 오르고 응찰률이 낮아져, 오늘 오후 1시 7년물 입찰에 시선이 쏠립니다.",
+   "title_ko": "7년물 국채 440억 달러 입찰 수요 부진… 낙찰금리 4.985%, 10년물은 5.1% 터치",
+   "summary_ko": "440억 달러 규모 7년물 입찰에서 응찰률이 2.30배로 직전(2.43배)보다 낮았고 2021년 12월 이후 7년물 중 가장 낮았다는 보도가 있습니다. 10년물은 장중 5.105%까지 올랐습니다.",
    "detail_ko": [
-    "월요일 2년물 국채는 낙찰금리 4.864%(직전 4.7%), 응찰률 2.47배(직전 2.65배)였고, 5년물은 4.888%(직전 4.719%), 응찰률 2.26배(직전 2.37배)였습니다. 수요가 약해졌다는 신호로 해석됩니다.",
-    "10년물 금리는 5.03% 안팎이며, 달러지수는 0.36% 올라 106.45를 기록했고 금은 0.9% 내린 온스당 3,603달러 수준입니다.",
-    "시장은 1월 연준 금리 인상을 80% 이상 반영하고 있습니다. 12월 8~9일 회의 의사록은 30일(수) 오후 2시에 공개되며, 오늘 오후 1시 440억 달러 규모 7년물 입찰이 진행됩니다(직전 낙찰금리 4.708%)."
+    "재무부가 29일 440억 달러어치 7년물 국채를 4.985% 낙찰금리에 발행했습니다. 응찰률은 2.30배로 직전 입찰 2.43배를 밑돌았습니다.",
+    "입찰 부진 속에 10년물 금리는 장중 5.105%까지 올라 12월 4일 이후 최고를 기록했고, 이후 5.06% 안팎으로 마감했습니다.",
+    "2·5년물 입찰에 이어 이번에도 수요가 약해 장기 금리 부담이 이어지고 있습니다."
    ],
-   "impact_ko": "입찰이 부진하면 장기금리가 더 오르고 성장주·반도체주 밸류에이션 부담이 커질 수 있습니다.",
-   "korea_ko": "미 금리와 달러 강세는 원화 약세 압력과 외국인 수급 변동 요인으로 작용합니다.",
+   "impact_ko": "장기 금리 상승은 성장주 밸류에이션과 주택시장에 부담입니다. 1월 인상 기대와 맞물려 금리 민감 업종이 약세를 보일 수 있습니다.",
+   "korea_ko": "미 금리 상승은 원·달러 환율과 외국인 수급에 부담을 줍니다.",
    "tickers": [
     "US10Y",
-    "US2Y",
-    "DXY",
-    "GLD"
+    "US7Y"
    ],
    "terms": [
     {
      "abbr": "FOMC",
      "en": "Federal Open Market Committee",
      "ko": "연방공개시장위원회"
-    },
-    {
-     "abbr": "bid-to-cover",
-     "en": "Bid-to-cover ratio",
-     "ko": "응찰률(응찰액÷낙찰액)"
     }
    ]
   },
@@ -1386,6 +1387,133 @@
     "IONQ"
    ],
    "terms": []
+  },
+  {
+   "id": "20261229-alphabet-gemini",
+   "order": 3,
+   "time": "12/29 장중",
+   "category": "AI·반도체",
+   "importance": 3,
+   "korea": false,
+   "source": "Benzinga",
+   "url": "https://benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
+   "title_en": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally",
+   "title_ko": "알파벳, 제미나이 모델 코드 2종 유출 공시에 1.6%↓… 사이버보안주는 상승",
+   "summary_ko": "알파벳이 해커가 제미나이 모델 2종의 코드를 복사했다고 공시하자 주가가 1.6% 하락했고 오크타 등 보안주는 올랐습니다.",
+   "detail_ko": [
+    "알파벳은 SEC 제출 서류와 블로그를 통해, 공격자가 직원 자격증명 취약점을 이용해 독립된 클라우드 테스트 환경에 접근해 제미나이 모델 두 종의 코드를 복사했다고 밝혔습니다. 침입은 12월 24~25일에 있었습니다.",
+    "회사는 모델 조작, 내부자 관여, 고객·학습 데이터 접근 흔적은 없다고 설명했습니다.",
+    "알파벳은 1.6% 내려 '매그니피센트7' 중 가장 부진했고, 오크타가 4.5% 오르는 등 사이버보안 ETF가 강세였습니다."
+   ],
+   "impact_ko": "AI 모델 보안 리스크가 부각되며 대형 기술주 부담이 커졌고 보안주에는 수요 기대가 반영됐습니다.",
+   "tickers": [
+    "GOOGL",
+    "OKTA",
+    "CIBR"
+   ],
+   "terms": [
+    {
+     "abbr": "SEC",
+     "en": "Securities and Exchange Commission",
+     "ko": "미국 증권거래위원회"
+    },
+    {
+     "abbr": "ETF",
+     "en": "Exchange-Traded Fund",
+     "ko": "상장지수펀드"
+    }
+   ],
+   "market": "US",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "20261229-micron-cxmt",
+   "order": 4,
+   "time": "12/29 장 마감",
+   "category": "AI·반도체",
+   "importance": 3,
+   "korea": true,
+   "source": "Stock Titan·AP",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "title_en": "Stock Market Today Live, December 29, 2026: Tech Stocks Drag the Market Lower",
+   "title_ko": "마이크론 4.5%↓·엔비디아 1.2%↓… 칩 수출통제법 시행 앞두고 반도체 약세, 메모리는 중국 CXMT 경쟁 우려",
+   "summary_ko": "금요일 시행되는 칩 수출통제법을 앞두고 반도체 ETF(SMH)가 1.7% 하락했고 마이크론은 4.5% 내렸습니다.",
+   "detail_ko": [
+    "반도체주는 대중 AI 칩 수출통제법이 금요일 발효되는 것을 앞두고 약세였습니다. 반도체 ETF(SMH)는 약 1.7% 하락했습니다.",
+    "메모리 업체는 중국 CXMT와의 경쟁 우려까지 겹쳐 마이크론이 4.5% 내렸습니다. 엔비디아는 1.2%, 아스테라랩스는 5% 넘게 떨어졌습니다.",
+    "중국 외교부는 미국에 법안 중단을 촉구하며 '단호한 대응'을 경고했지만 구체적 조치는 밝히지 않았습니다."
+   ],
+   "impact_ko": "규제 발효와 중국의 보복 가능성이 반도체 업종 변동성을 키우고 있습니다.",
+   "korea_ko": "마이크론 약세와 CXMT 경쟁 우려는 삼성전자·SK하이닉스 등 국내 메모리주에 직접적인 부담입니다.",
+   "tickers": [
+    "MU",
+    "NVDA",
+    "SMH",
+    "ASTS"
+   ],
+   "terms": [
+    {
+     "abbr": "ETF",
+     "en": "Exchange-Traded Fund",
+     "ko": "상장지수펀드"
+    },
+    {
+     "abbr": "CXMT",
+     "en": "ChangXin Memory Technologies",
+     "ko": "창신메모리(중국 D램 업체)"
+    }
+   ],
+   "market": "US",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "20261229-case-shiller",
+   "order": 5,
+   "time": "12/29 09:00 ET",
+   "category": "경제지표",
+   "importance": 2,
+   "korea": false,
+   "source": "TipRanks",
+   "url": "https://tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries",
+   "title_en": "",
+   "title_ko": "10월 미국 주택가격 전년 대비 1.9% 상승… 9월(2.1%)보다 둔화",
+   "summary_ko": "10월 미국 주택가격이 전년 대비 1.9% 올라 9월 2.1%보다 상승폭이 줄었습니다.",
+   "detail_ko": [
+    "29일 발표된 10월 미국 주택가격 상승률은 전년 대비 1.9%로 9월(2.1%)보다 낮아졌습니다.",
+    "앞서 나온 신규주택 판매 감소와 5%대 장기 금리를 함께 보면 주택시장 둔화 흐름이 이어지는 모습입니다."
+   ],
+   "impact_ko": "고금리가 주택 경기를 누르고 있다는 신호지만 시장 영향은 제한적이었습니다.",
+   "tickers": [
+    "XHB"
+   ],
+   "terms": [],
+   "market": "US",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "20261229-moderna-patent",
+   "order": 6,
+   "time": "12/29 장 마감",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "title_en": "",
+   "title_ko": "모더나 6.7%↑ S&P 500 최대 상승… 특허 소송 항소심에서 유리한 판결 보도",
+   "summary_ko": "모더나가 특허 관련 항소법원 판결 보도에 6.7% 올라 S&P 500 종목 중 상승률 1위였습니다.",
+   "detail_ko": [
+    "모더나는 미 항소법원이 특허 사건에서 모더나 쪽에 유리하게 판결했다는 소식에 6.7% 올랐습니다. 반대편인 아뷰터스 바이오파마는 18% 넘게 급락했습니다.",
+    "아뷰터스가 추가 심리를 요청할 수 있다고 알려졌습니다. 구체적 판결 내용은 추가 확인이 필요합니다."
+   ],
+   "impact_ko": "소송 리스크 완화로 모더나 주가가 반등했습니다.",
+   "tickers": [
+    "MRNA",
+    "ABUS"
+   ],
+   "terms": [],
+   "market": "US",
+   "date": "2026-12-29"
   }
  ]
 }
