@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.29 (화) 07:10 KST",
+ "updated_ko": "2026.12.30 (수) 00:10 KST",
  "news": [
   {
    "id": "20261223-pce-nov",
@@ -152,70 +152,6 @@
    ]
   },
   {
-   "id": "20261221-premarket",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 1,
-   "time": "12/21 장 마감",
-   "category": "시황",
-   "importance": 3,
-   "korea": true,
-   "source": "AP(BNN Bloomberg)",
-   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-   "title_en": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-   "title_ko": "뉴욕증시 4거래일 연속 상승, 10월 이후 최장… S&P 500 0.7%↑ 7,349, 10년물 금리 5% 돌파",
-   "summary_ko": "S&P 500이 0.7% 올라 7,349.16에 마감하며 4거래일 연속 올랐고, 10년물 국채금리는 5.01%로 5%를 넘어섰습니다.",
-   "detail_ko": [
-    "21일 S&P 500은 47.83포인트(0.7%) 오른 7,349.16, 다우존스 산업평균은 225.20포인트(0.5%) 오른 49,799.83, 나스닥 종합은 129.10포인트(0.5%) 오른 25,017.28로 마감했습니다. 러셀 2000은 0.3% 오른 2,695.66입니다. S&P 500은 10월 초 기록 대비 6% 이내까지 회복했습니다.",
-    "종목별로는 제너럴모터스(GM)가 7.4% 올라 S&P 500 상승률 1위였고, 캐피털원이 인수하기로 한 카스닷컴은 32% 급등했습니다. 반도체는 엇갈려 브로드컴 2.4%·엔비디아 0.2% 상승, AMD 1.5%·마이크론 0.8% 하락했습니다. 엔비디아는 장중 3.3% 상승과 하락 사이를 오갔습니다.",
-    "10년물 국채금리는 금요일 4.98%에서 5.01%로 올랐고, 브렌트유는 0.7% 오른 배럴당 90.61달러였습니다. 인플레이션은 연준 목표(2%)를 크게 웃돌며, 다수 연준 인사가 내년 최소 두 차례 추가 금리 인상을 예상하는 것으로 전해졌습니다.",
-    "해외에서는 코스피 2.7%, 닛케이225 1.6%, 독일 DAX 1.3% 올랐습니다.",
-    "※ 23일 개인소비지출(PCE) 물가와 3분기 국내총생산(GDP) 확정치를 앞두고 24일은 조기 폐장합니다."
-   ],
-   "impact_ko": "금리 5%대에도 지수는 반등을 이어갔지만, 23일 PCE 결과에 따라 추가 인상 기대와 변동성이 커질 수 있습니다.",
-   "korea_ko": "미 증시 훈풍 속에 코스피가 2.7% 올랐으나, 미 10년물 5% 돌파는 원/달러 환율과 외국인 수급에 부담 요인입니다.",
-   "tickers": [
-    "SPY",
-    "QQQ",
-    "DIA",
-    "US10Y",
-    "GM",
-    "NVDA"
-   ],
-   "terms": [
-    {
-     "abbr": "PCE",
-     "en": "Personal Consumption Expenditures",
-     "ko": "개인소비지출 물가지수"
-    },
-    {
-     "abbr": "GDP",
-     "en": "Gross Domestic Product",
-     "ko": "국내총생산"
-    },
-    {
-     "abbr": "CME",
-     "en": "Chicago Mercantile Exchange",
-     "ko": "시카고상품거래소"
-    },
-    {
-     "abbr": "WTI",
-     "en": "West Texas Intermediate",
-     "ko": "서부텍사스산원유"
-    },
-    {
-     "abbr": "AMD",
-     "en": "Advanced Micro Devices",
-     "ko": "어드밴스트 마이크로 디바이시스"
-    },
-    {
-     "abbr": "Brent",
-     "en": "Brent crude",
-     "ko": "브렌트유(북해산 원유)"
-    }
-   ]
-  },
-  {
    "id": "20261221-senate-chips",
    "market": "US",
    "date": "2026-12-22",
@@ -266,292 +202,6 @@
      "abbr": "NYT",
      "en": "New York Times",
      "ko": "뉴욕타임스"
-    }
-   ]
-  },
-  {
-   "id": "20261221-trump-rate-cut",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 3,
-   "time": "12/20 (일)",
-   "category": "주요 발언",
-   "importance": 2,
-   "korea": true,
-   "source": "Benzinga",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
-   "title_en": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut",
-   "title_ko": "트럼프 '연준, 금리 3%p 내리면 10년간 20조 달러 효과'… 인상 직후 인하 압박",
-   "summary_ko": "트럼프 대통령이 일요일 SNS에 연준이 금리를 3%포인트 내리면 10년간 20조 달러의 효과가 난다는 그래픽을 올렸습니다.",
-   "detail_ko": [
-    "트럼프 대통령은 20일(일) 트루스소셜에 금리를 3%포인트 인하하면 연 2조 달러, 10년간 20조 달러의 이익이 생긴다는 그래픽을 게시했습니다. 산출 근거는 제시되지 않았습니다.",
-    "연준은 이달 기준금리를 0.25%p 올려 상단 4.25%가 된 상태이며, 이번 게시물에 대한 연준 인사의 공식 반응은 확인되지 않았습니다.",
-    "CME 페드워치는 1월 회의 뒤 추가 인상 확률을 80%대로 반영하고 있어 시장 기대와는 큰 간극이 있습니다."
-   ],
-   "impact_ko": "금리 인하 압박이 이어지지만 시장은 오히려 추가 인상 쪽에 베팅하고 있습니다.",
-   "korea_ko": "미국 금리 경로 불확실성은 원/달러 환율 변동성 요인입니다.",
-   "tickers": [
-    "FED",
-    "US10Y"
-   ],
-   "terms": [
-    {
-     "abbr": "CME",
-     "en": "Chicago Mercantile Exchange",
-     "ko": "시카고상품거래소"
-    }
-   ]
-  },
-  {
-   "id": "20261221-oil-mideast",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 4,
-   "time": "12/21 장 마감",
-   "category": "원자재",
-   "importance": 2,
-   "korea": true,
-   "source": "AP(BNN Bloomberg)",
-   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-   "title_en": "",
-   "title_ko": "이란·후티 공격 확대 속 브렌트유 0.7%↑ 배럴당 90.61달러… 지난주 약 6% 상승 이어가",
-   "summary_ko": "브렌트유가 21일 0.7% 올라 배럴당 90.61달러로 마감하며 지난주 약 6% 상승분에 더했습니다.",
-   "detail_ko": [
-    "보도에 따르면 이란이 중동에서 공세를 강화하고 이란 지원 후티 반군이 사우디아라비아 항구를 겨냥하면서 WTI는 약 80~81달러까지 올랐습니다.",
-    "다만 한 달 전보다는 여전히 크게 낮은 수준이어서 항공 등 연료 소비 업종에는 비용 완화 요인이 남아 있습니다.",
-    "AP는 21일 브렌트유 종가를 90.61달러(+0.7%)로 전했습니다. 개장 전 기준 WTI는 80달러 안팎이었습니다."
-   ],
-   "impact_ko": "유가 반등은 인플레이션 우려를 키워 10년물 5% 돌파 등 금리 부담으로 이어질 수 있습니다.",
-   "korea_ko": "원유 수입 의존도가 높은 한국은 유가 상승 시 무역수지와 정유·화학·항공 업종 실적에 영향을 받습니다.",
-   "tickers": [
-    "CL=F",
-    "BZ=F"
-   ],
-   "terms": [
-    {
-     "abbr": "WTI",
-     "en": "West Texas Intermediate",
-     "ko": "서부텍사스산원유"
-    },
-    {
-     "abbr": "Brent",
-     "en": "Brent crude",
-     "ko": "브렌트유(북해산 원유)"
-    }
-   ]
-  },
-  {
-   "id": "20261221-anthropic-ndx",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 5,
-   "time": "12/21 장 마감",
-   "category": "AI·반도체",
-   "importance": 2,
-   "korea": true,
-   "source": "AP(BNN Bloomberg)·Motley Fool",
-   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-   "title_en": "Why Anthropic Stock Is Down Today",
-   "title_ko": "앤트로픽, 나스닥 100 편입 첫날 4.2% 하락… 6거래일 연속 상승 마감, 지수 매수는 이미 선반영",
-   "summary_ko": "앤트로픽이 나스닥 100 편입 첫날 4.2% 내려 6거래일 연속 상승이 끝났습니다. 장중 낙폭은 8%에 가까웠습니다.",
-   "detail_ko": [
-    "AP에 따르면 앤트로픽(ANT)은 나스닥 100 편입 첫 거래일인 21일 4.2% 하락해 약 148.5달러로 마감했습니다. 금요일에는 13% 급등해 사상 최고가 155.07달러를 찍었습니다.",
-    "장중에는 저가 136.66달러, 한때 8% 가까이 밀렸습니다. 모틀리풀은 지수 추종 펀드가 금요일 종가까지 사야 했던 물량(120억 달러 이상)이 이미 소화돼 '재료 소멸 후 매도'가 나온 것으로 풀이했습니다. JP모건은 패시브 매수 규모를 약 190억 달러로 상향 추정했습니다.",
-    "나스닥 100에서는 코어위브가 빠졌습니다. 최대 3억 300만 주가 1월 5일부터 매도 가능해지고 1월 19일, 2월 2일에도 추가 물량이 풀릴 예정입니다. 첫 상장사 실적 발표일은 정해지지 않았습니다."
-   ],
-   "impact_ko": "편입에 따른 일회성 수급이 끝나 주가는 AI 투자 기대와 1월 보호예수 해제 물량에 더 민감해질 전망입니다.",
-   "korea_ko": "AI 인프라 확대 기조는 한국 메모리·전력기기 업체 수요 전망과 직결됩니다.",
-   "tickers": [
-    "ANT",
-    "QQQ",
-    "CRWV"
-   ],
-   "terms": [
-    {
-     "abbr": "AI",
-     "en": "Artificial Intelligence",
-     "ko": "인공지능"
-    },
-    {
-     "abbr": "ANT",
-     "en": "Anthropic (Nasdaq ticker)",
-     "ko": "앤트로픽 종목코드"
-    }
-   ]
-  },
-  {
-   "id": "20261221-week-ahead",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 6,
-   "time": "12/21 (월) 주간",
-   "category": "주간 일정",
-   "importance": 3,
-   "korea": true,
-   "source": "PreMarket Daily",
-   "url": "https://premarketdaily.com/2026/12/20/can-november-pce-settle-the-inflation-debate-after-the-feds-rate-hike/",
-   "title_en": "Week ahead: PCE, Dec 21-27",
-   "title_ko": "이번 주 일정: 23일 PCE·GDP 확정치, 24일 조기 폐장… 연휴 앞 얇은 거래",
-   "summary_ko": "이번 주는 23일 11월 PCE 물가와 3분기 GDP 확정치가 핵심이며 24일은 증시가 조기 폐장합니다.",
-   "detail_ko": [
-    "22일(화) 오전 10시 12월 소비자신뢰지수, 개장 전 페이첵스(PAYX) 실적, KB홈 실적이 예정돼 있습니다.",
-    "23일(수) 오전 8시 30분 11월 PCE 물가(근원 전월 대비 +0.2% 예상, 전년 대비 약 3.75%), 3분기 GDP 확정치, 내구재 주문, 오전 10시 신규주택판매가 발표됩니다.",
-    "24일(목)은 조기 폐장, 25일(금)은 크리스마스로 휴장입니다. 휴장·단축 시간은 거래소 공지로 재확인이 필요합니다.",
-    "연준 인사 공식 연설 일정은 확인되지 않았습니다."
-   ],
-   "impact_ko": "PCE가 예상보다 높으면 추가 금리 인상 기대가 더 커질 수 있습니다.",
-   "korea_ko": "PCE 결과는 한국 시간 23일 밤 원/달러 환율과 24일 코스피에 영향을 줄 수 있습니다.",
-   "tickers": [
-    "PCE",
-    "GDP",
-    "PAYX",
-    "KBH"
-   ],
-   "terms": [
-    {
-     "abbr": "PCE",
-     "en": "Personal Consumption Expenditures",
-     "ko": "개인소비지출 물가지수"
-    },
-    {
-     "abbr": "GDP",
-     "en": "Gross Domestic Product",
-     "ko": "국내총생산"
-    }
-   ]
-  },
-  {
-   "id": "20261221-gm",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 7,
-   "time": "12/21 장 마감",
-   "category": "기업·실적",
-   "importance": 2,
-   "korea": false,
-   "source": "Around Prague",
-   "url": "https://aroundprague.cz/en/news/us/why-is-gm-stock-up-today-shares-jump-7-4-to-91-43-on-brazil-plant-investment",
-   "title_en": "Why Is GM Stock Up Today? Shares Jump 7.4% to $91.43 on Brazil Plant Investment",
-   "title_ko": "GM 7.4% 급등해 91.43달러 마감… 4거래일 연속 상승, 나스닥 100 편입",
-   "summary_ko": "제너럴모터스(GM)가 7.4% 올라 91.43달러로 마감하며 S&P 500 상승률 1위를 기록했습니다.",
-   "detail_ko": [
-    "GM은 금요일 종가 85.10달러에서 6.33달러 올라 91.43달러로 마감했고, 장중 범위는 86.38~92.00달러, 52주 최고가는 93.70달러입니다. AP는 4거래일 연속 상승이며 나스닥 100에 편입됐다고 전했습니다.",
-    "한 보도는 GM이 브라질 공장 인수에 14억 헤알을 투입하기로 했다는 내용을 상승 배경으로 제시했지만, 해당 매체도 이 이유를 독립적으로 확인하지는 못했다고 밝혔습니다. 상승폭이 시장 전체 흐름보다 훨씬 커 종목 고유 요인이 작용한 것으로 보입니다.",
-    "전기차 전환 비용과 소비자 신용 여건 변화는 여전히 자동차업계의 부담입니다."
-   ],
-   "impact_ko": "개별 호재와 지수 편입 수급이 겹친 상승으로, 자동차주 전반으로 확산될지는 불투명합니다.",
-   "korea_ko": "",
-   "tickers": [
-    "GM"
-   ],
-   "terms": [
-    {
-     "abbr": "EV",
-     "en": "Electric Vehicle",
-     "ko": "전기차"
-    }
-   ]
-  },
-  {
-   "id": "20261221-carscom",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 8,
-   "time": "12/21 발표",
-   "category": "기업·실적",
-   "importance": 2,
-   "korea": false,
-   "source": "Capital One(SEC 제출 보도자료)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
-   "title_en": "Capital One to acquire Cars.com",
-   "title_ko": "캐피털원, 카스닷컴을 주당 17달러 현금 인수… 카스닷컴 32% 급등",
-   "summary_ko": "캐피털원이 온라인 자동차 장터 카스닷컴을 약 9억 9,300만 달러에 인수하기로 해 카스닷컴 주가가 32% 뛰었습니다.",
-   "detail_ko": [
-    "캐피털원은 카스닷컴을 주당 17달러 현금, 지분가치 약 9억 9,300만 달러에 인수하기로 했습니다. 자회사가 공개매수를 진행하고 이후 잔여 지분은 합병으로 정리합니다.",
-    "회사는 자사 자동차금융 도구와 카스닷컴의 소비자 트래픽·딜러 소프트웨어를 결합해, 구매자가 일찍 금융 조건을 확인하고 딜러는 사전 승인된 고객을 받게 한다는 구상입니다.",
-    "카스닷컴 이사회는 만장일치로 승인했고, 거래는 2027년 1분기 마무리가 목표입니다. 미국 반독점 대기 기간 종료와 캐나다 경쟁법 승인, 과반 주주의 응모가 조건입니다. 21일 캐피털원은 0.3% 내렸습니다."
-   ],
-   "impact_ko": "대형 카드·자동차 대출사의 플랫폼 인수 사례로, 자동차 금융 경쟁 구도에 영향을 줄 수 있습니다.",
-   "korea_ko": "",
-   "tickers": [
-    "CARS",
-    "COF"
-   ],
-   "terms": [
-    {
-     "abbr": "HSR",
-     "en": "Hart-Scott-Rodino Act",
-     "ko": "하트·스콧·로디노 반독점법"
-    }
-   ]
-  },
-  {
-   "id": "20261221-vistra-nuclear",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 9,
-   "time": "12/21 장중",
-   "category": "기업·실적",
-   "importance": 2,
-   "korea": false,
-   "source": "AP(BNN Bloomberg)",
-   "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-   "title_en": "US stocks roll to another gain and Wall Street's longest winning streak since October",
-   "title_ko": "비스트라, 펜실베이니아 원전 증설 검토… 비스트라 6.5%·엑스에너지 9.3% 상승",
-   "summary_ko": "비스트라가 쇼핑포트 발전소에 원자력을 추가하는 방안을 검토한다고 밝혀 비스트라와 엑스에너지가 올랐습니다.",
-   "detail_ko": [
-    "AP에 따르면 전력회사 비스트라는 펜실베이니아주 쇼핑포트 발전소에 원자력 발전을 추가하는 방안을 연구 중이라고 밝혔고, 이 전력은 아마존에 공급될 수 있다고 전해졌습니다.",
-    "이 소식에 비스트라는 6.5%, 소형모듈원전(SMR) 업체 엑스에너지는 9.3% 올랐습니다. 아마존은 엑스에너지의 투자자이기도 합니다."
-   ],
-   "impact_ko": "AI 데이터센터 전력 수요가 원전 관련주 상승 재료로 이어지는 흐름이 이어졌습니다.",
-   "korea_ko": "",
-   "tickers": [
-    "VST",
-    "AMZN"
-   ],
-   "terms": [
-    {
-     "abbr": "SMR",
-     "en": "Small Modular Reactor",
-     "ko": "소형모듈원자로"
-    }
-   ]
-  },
-  {
-   "id": "20261221-trump-iran-ndaa",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 10,
-   "time": "12/21 트루스소셜",
-   "category": "주요 발언",
-   "importance": 2,
-   "korea": true,
-   "source": "The National",
-   "url": "https://thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat",
-   "title_en": "Trump again declares Iran is on brink of defeat as Democrats block defence bill",
-   "title_ko": "트럼프 '이란은 지고 있고 항복하려 필사적'… 국방수권법은 상원 표결서 4표 모자라",
-   "summary_ko": "트럼프 대통령이 21일 이란이 항복을 원한다고 주장했고, 국방수권법은 20일 상원 절차 표결에서 60표에 4표 모자랐습니다.",
-   "detail_ko": [
-    "트럼프 대통령은 21일 트루스소셜 글 두 건에서 이란이 '크게 지고 있으며 항복하려 필사적'이라고 밝히고, 민주당의 국방 법안 반대가 미국인 사상자를 낳는다고 주장했습니다.",
-    "상원은 20일(일) 약 1조 1,500억 달러 규모 국방수권법(NDAA) 진행 표결에서 찬성 56, 반대 42로 필요한 60표에 못 미쳤습니다. 1월 1일까지 통과되지 않으면 65년 만의 첫 불발입니다. 임시예산으로 국방부는 3월 19일까지 자금이 확보돼 당장의 영향은 제한적입니다.",
-    "미국은 이스라엘과 함께 2월 28일 이란과 전쟁을 시작했습니다. 대통령은 앞서 타결이 임박했다고 여러 차례 밝혔으며, 전쟁 비용과 장기화에 대해 샌더스 상원의원 등은 반대 입장을 냈습니다. 상원은 같은 날 외국정보감시법(FISA) 702조 재승인안도 73대 25로 처리했습니다."
-   ],
-   "impact_ko": "중동 갈등이 길어질수록 유가와 물가·금리 부담이 이어질 수 있고, 국방예산 불확실성은 방산주에 변수입니다.",
-   "korea_ko": "중동 불안이 이어지면 유가와 원/달러 환율 변동성이 한국 수입물가와 정유·항공 업종에 부담이 될 수 있습니다.",
-   "tickers": [
-    "ITA",
-    "CL=F"
-   ],
-   "terms": [
-    {
-     "abbr": "NDAA",
-     "en": "National Defense Authorization Act",
-     "ko": "국방수권법"
-    },
-    {
-     "abbr": "FISA",
-     "en": "Foreign Intelligence Surveillance Act",
-     "ko": "외국정보감시법"
     }
    ]
   },
@@ -1093,43 +743,6 @@
    ]
   },
   {
-   "id": "20261221-costco-refund",
-   "market": "US",
-   "date": "2026-12-21",
-   "order": 11,
-   "time": "12/21 보도",
-   "category": "기업·실적",
-   "importance": 2,
-   "korea": false,
-   "source": "Kiplinger",
-   "url": "https://kiplinger.com/taxes/costco-cuts-prices-after-receiving-trump-tariff-refunds",
-   "title_en": "Costco Cuts Prices After $490M Trump Tariff Refunds",
-   "title_ko": "코스트코, 관세 환급금 약 4억9천만 달러 대부분을 가격 인하로 돌려… 환급금 소비자 환원 첫 사례",
-   "summary_ko": "코스트코가 관세 환급금과 이자 약 4억8,900만 달러를 받았고 대부분을 회원 대상 가격 인하에 쓰고 있습니다.",
-   "detail_ko": [
-    "미국 연방대법원이 올해 2월 20일 트럼프 대통령의 국제비상경제권한법(IEEPA) 관세 부과가 권한을 넘었다고 판결한 뒤, 코스트코는 관세 환급금과 이자 약 4억8,900만 달러를 받았다고 합니다. 최근 분기에 약 3억500만 달러, 직전 분기에 약 1억8,400만 달러입니다.",
-    "론 바크리스 CEO는 12월 10일 실적 발표 콘퍼런스콜에서 환급금을 계속 가격 인하에 투자하고 있다고 말했습니다. 환급 수표를 돌려주는 대신 리브아이 스테이크, 화장지, 커피, 올리브유 등 품목 가격을 낮추는 방식입니다.",
-    "한 회원은 현금 환원이 맞다며 소송을 냈습니다. 환급금을 어떻게 쓰느냐가 기업별로 갈릴 수 있어 관세 환급이 물가와 기업 이익에 미치는 영향이 주목됩니다."
-   ],
-   "impact_ko": "관세 환급금이 가격 인하로 이어지면 소비재 물가를 소폭 낮출 수 있고, 다른 유통업체의 환급금 처리 방식에도 참고가 됩니다.",
-   "korea_ko": "",
-   "tickers": [
-    "COST"
-   ],
-   "terms": [
-    {
-     "abbr": "IEEPA",
-     "en": "International Emergency Economic Powers Act",
-     "ko": "국제비상경제권한법"
-    },
-    {
-     "abbr": "CEO",
-     "en": "Chief Executive Officer",
-     "ko": "최고경영자"
-    }
-   ]
-  },
-  {
    "market": "US",
    "korea": true,
    "id": "20261224-trump-sign-chip",
@@ -1363,7 +976,8 @@
     "트럼프 대통령은 28일(월) 새벽 소셜미디어에 미군이 쿠바의 '공격용 드론·미사일 프로그램'과 연관된 하바나 항구 군사시설 및 해군 조선소를 정밀 타격했고 '완전히 성공적'이었다고 올렸습니다.",
     "피트 헤그세스 전쟁부 장관은 남부사령부가 F-35 전투기를 동원해 공중·해상 공격용 드론을 파괴했다며, 보복이 있으면 '압도적인 무력'으로 대응하겠다고 말했습니다. 마르코 루비오 국무장관은 이 드론 계획을 미국에 대한 위협이라고 규정했습니다.",
     "쿠바 정부는 이번 공격이 정당화될 수 없다고 반발했다고 보도됐으며, 인명 피해는 확인되지 않았습니다. 올해 1월 3일 미국이 쿠바의 우방인 베네수엘라 마두로 대통령을 체포한 뒤 두 나라의 긴장이 이어져 왔습니다.",
-    "장 마감 기준 노르웨이전 크루즈는 3.1%, 로열캐리비안은 2.3%, 카니발은 1.9% 내렸습니다. 미 연방항공청(FAA)은 한때 미국 항공사의 쿠바 영공 비행을 제한했고, 항공주도 장 초반 2% 넘게 밀렸습니다."
+    "장 마감 기준 노르웨이전 크루즈는 3.1%, 로열캐리비안은 2.3%, 카니발은 1.9% 내렸습니다. 미 연방항공청(FAA)은 한때 미국 항공사의 쿠바 영공 비행을 제한했고, 항공주도 장 초반 2% 넘게 밀렸습니다.",
+    "29일 아시아 시장에서 쿠바가 미국과의 남은 외교 관계를 끊고 미국 외교관 철수를 요구했다는 보도가 나왔고, 아직 군사 보복은 없어 확전 우려는 제한적입니다."
    ],
    "impact_ko": "카리브해 지역 지정학 위험이 커지며 크루즈·항공 등 여행주에 단기 부담이 되고 방산주에는 관심이 쏠립니다. 확전 여부에 따라 안전자산 선호가 강해질 수 있습니다.",
    "tickers": [
@@ -1599,6 +1213,179 @@
      "ko": "비트코인"
     }
    ]
+  },
+  {
+   "id": "20261229-open",
+   "market": "US",
+   "date": "2026-12-29",
+   "order": 1,
+   "time": "12/29 개장 직후",
+   "category": "시황",
+   "importance": 3,
+   "korea": true,
+   "source": "Invezz / Reuters 인용",
+   "url": "https://invezz.com/news/2026/12/29/nasdaq-opens-lower-as-chip-export-curbs-rising-treasury-yields-weigh-on-wall-street/",
+   "title_en": "Nasdaq opens lower as chip export curbs, rising Treasury yields weigh on Wall Street",
+   "title_ko": "뉴욕증시 보합권 출발… 칩 수출통제·10년물 5% 재돌파에 나스닥 0.06%↓",
+   "summary_ko": "개장 직후 S&P 500 0.03%↓, 나스닥 0.06%↓, 다우 13포인트↑로 혼조세이며 10년물 금리는 12월 4일 이후 처음 5%를 웃돌았습니다.",
+   "detail_ko": [
+    "12월 29일 개장 직후 S&P 500지수는 0.03%, 나스닥종합지수는 0.06% 내렸고 다우지수는 13포인트가량 올랐습니다. 전날(28일)에는 나스닥 0.4%, S&P 500 0.2%, 다우 0.1% 하락했습니다.",
+    "일요일 트럼프 대통령이 중국의 첨단 AI 칩 접근을 제한하는 법안에 서명하지 않고 법으로 발효되게 두겠다고 밝히면서 퀄컴(0.7%↓), 인텔(0.8%↓), AMD(0.4%↓) 등 반도체주가 약세입니다. 필라델피아반도체지수는 올해 38% 넘게 올라 S&P 500(약 8%)을 크게 앞서 있어 차익 실현 부담도 있습니다.",
+    "이번 주는 금요일(1월 1일) 신정 휴장으로 거래가 얇습니다. 산타랠리 구간 S&P 500 수익률은 현재 0.5% 수준이며, 수요일 공개되는 12월 연준 의사록이 다음 변수입니다."
+   ],
+   "impact_ko": "고금리와 AI 투자 지속성 우려가 겹쳐 연말 얇은 장에서 반도체 중심의 변동성이 커질 수 있습니다.",
+   "korea_ko": "칩 수출통제 법안과 미 금리 상승은 삼성전자·SK하이닉스 등 반도체주와 원/달러 환율에 부담 요인입니다.",
+   "tickers": [
+    "SPX",
+    "IXIC",
+    "DJI",
+    "SOX",
+    "US10Y"
+   ],
+   "terms": [
+    {
+     "abbr": "SOX",
+     "en": "PHLX Semiconductor Index",
+     "ko": "필라델피아반도체지수"
+    },
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
+  },
+  {
+   "id": "20261229-yields-auction",
+   "market": "US",
+   "date": "2026-12-29",
+   "order": 2,
+   "time": "12/29 개장 전",
+   "category": "연준·금리",
+   "importance": 3,
+   "korea": true,
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026",
+   "title_en": "US Stocks Slip 0.16% as Bond Demand Softens",
+   "title_ko": "2·5년물 국채 입찰 수요 약화… 10년물 5% 안팎 유지, 오늘 7년물 입찰이 시험대",
+   "summary_ko": "전날 2년물·5년물 국채 입찰에서 낙찰금리가 직전보다 크게 오르고 응찰률이 낮아져, 오늘 오후 1시 7년물 입찰에 시선이 쏠립니다.",
+   "detail_ko": [
+    "월요일 2년물 국채는 낙찰금리 4.864%(직전 4.7%), 응찰률 2.47배(직전 2.65배)였고, 5년물은 4.888%(직전 4.719%), 응찰률 2.26배(직전 2.37배)였습니다. 수요가 약해졌다는 신호로 해석됩니다.",
+    "10년물 금리는 5.03% 안팎이며, 달러지수는 0.36% 올라 106.45를 기록했고 금은 0.9% 내린 온스당 3,603달러 수준입니다.",
+    "시장은 1월 연준 금리 인상을 80% 이상 반영하고 있습니다. 12월 8~9일 회의 의사록은 30일(수) 오후 2시에 공개되며, 오늘 오후 1시 440억 달러 규모 7년물 입찰이 진행됩니다(직전 낙찰금리 4.708%)."
+   ],
+   "impact_ko": "입찰이 부진하면 장기금리가 더 오르고 성장주·반도체주 밸류에이션 부담이 커질 수 있습니다.",
+   "korea_ko": "미 금리와 달러 강세는 원화 약세 압력과 외국인 수급 변동 요인으로 작용합니다.",
+   "tickers": [
+    "US10Y",
+    "US2Y",
+    "DXY",
+    "GLD"
+   ],
+   "terms": [
+    {
+     "abbr": "FOMC",
+     "en": "Federal Open Market Committee",
+     "ko": "연방공개시장위원회"
+    },
+    {
+     "abbr": "bid-to-cover",
+     "en": "Bid-to-cover ratio",
+     "ko": "응찰률(응찰액÷낙찰액)"
+    }
+   ]
+  },
+  {
+   "id": "20261229-asia-kospi",
+   "market": "US",
+   "date": "2026-12-29",
+   "order": 3,
+   "time": "12/29 서울·도쿄 장 마감",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": true,
+   "source": "AP (News4Jax)",
+   "url": "https://www.news4jax.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/",
+   "title_en": "Asian shares advance despite losses in US technology stocks after strikes on Cuba",
+   "title_ko": "코스피 1.2%↑ 5,200 회복… SK하이닉스 2.7%·삼성전자 1.3% 반등, 닛케이도 상승",
+   "summary_ko": "코스피가 1.2% 오른 5,200.88에 마감하며 전날 낙폭을 일부 만회했고, 닛케이225는 0.7% 오른 60,377.70이었습니다.",
+   "detail_ko": [
+    "서울장에서 SK하이닉스가 2.7%, 삼성전자가 1.3% 올랐습니다. 일본에서는 도쿄일렉트론 1.5%, 어드밴테스트 2%가 올랐고 대만 가권지수는 1.8% 상승했습니다.",
+    "홍콩 항셍지수는 1.1%, 상하이종합지수는 0.2% 올랐습니다. 중국 메모리 업체 CXMT는 미 국방부가 중국군 연계 기업 목록에서 제외했다는 소식에 상하이에서 0.7% 올랐습니다.",
+    "달러/엔은 162.71엔, 유로/달러는 1.0668달러였습니다."
+   ],
+   "impact_ko": "미국 기술주 약세에도 아시아 반도체 관련주는 저가 매수세로 반등했습니다.",
+   "korea_ko": "칩 수출통제법 우려로 2% 넘게 빠졌던 코스피가 하루 만에 일부 회복했으나, 법안 후속 조치와 미 금리가 단기 변수입니다.",
+   "tickers": [
+    "KOSPI",
+    "005930.KS",
+    "000660.KS",
+    "N225",
+    "CXMT"
+   ],
+   "terms": [
+    {
+     "abbr": "CXMT",
+     "en": "ChangXin Memory Technologies",
+     "ko": "창신메모리(중국 D램 업체)"
+    }
+   ]
+  },
+  {
+   "id": "20261229-goods-trade",
+   "market": "US",
+   "date": "2026-12-29",
+   "order": 4,
+   "time": "12/29 08:30 ET",
+   "category": "경제지표",
+   "importance": 2,
+   "korea": false,
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026",
+   "title_en": "US Stocks Slip 0.16% as Bond Demand Softens",
+   "title_ko": "11월 상품무역적자 1,627억 달러로 예상(1,472억)보다 확대… 댈러스 연은 제조업지수 -1.9",
+   "summary_ko": "11월 미국 상품무역수지 적자가 1,627억 달러로 시장 예상치 1,472억 달러보다 크게 늘었습니다.",
+   "detail_ko": [
+    "11월 미국 상품무역적자는 162.7bn달러로 예상 147.2bn달러를 웃돌았습니다. 관세 영향에도 수입이 줄지 않았음을 보여줍니다.",
+    "12월 댈러스 연은 제조업지수는 -1.9로 전월 6.8에서 하락했습니다. 이 수치는 Rio Times 브리핑 기준이므로 발표 시점과 수치는 원 통계로 재확인이 필요합니다."
+   ],
+   "impact_ko": "무역적자 확대는 4분기 GDP 순수출 기여도를 낮출 수 있습니다.",
+   "korea_ko": "",
+   "tickers": [
+    "USD"
+   ],
+   "terms": [
+    {
+     "abbr": "GDP",
+     "en": "Gross Domestic Product",
+     "ko": "국내총생산"
+    }
+   ]
+  },
+  {
+   "id": "20261229-ionq-midcap",
+   "market": "US",
+   "date": "2026-12-29",
+   "order": 5,
+   "time": "12/29 개장 전",
+   "category": "기업·실적",
+   "importance": 2,
+   "korea": false,
+   "source": "Invezz / Reuters 인용",
+   "url": "https://invezz.com/news/2026/12/29/nasdaq-opens-lower-as-chip-export-curbs-rising-treasury-yields-weigh-on-wall-street/",
+   "title_en": "",
+   "title_ko": "아이온큐, 1월 4일 S&P 미드캡 400 편입 예상에 개장 전 상승",
+   "summary_ko": "양자컴퓨팅 업체 아이온큐(IONQ)가 S&P 미드캡 400 편입이 예상되면서 개장 직후 개장 전 4.8%, 개장 후 약 14% 올랐습니다.",
+   "detail_ko": [
+    "아이온큐는 1월 4일부로 S&P 미드캡 400지수에 편입될 것으로 알려져 지수 추종 자금의 매수 기대가 반영됐습니다.",
+    "같은 시간 반도체주는 약세여서 AI·기술주 내에서도 종목별 온도 차가 큽니다."
+   ],
+   "impact_ko": "지수 편입 이벤트는 단기 수급 효과가 크지만 편입 후에는 차익 실현이 나올 수 있습니다.",
+   "korea_ko": "",
+   "tickers": [
+    "IONQ"
+   ],
+   "terms": []
   }
  ]
 }
