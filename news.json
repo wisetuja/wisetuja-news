@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.30 (수) 07:10 KST",
+ "updated_ko": "2026.12.31 (목) 00:10 KST",
  "news": [
   {
    "id": "20261223-pce-nov",
@@ -148,384 +148,6 @@
      "abbr": "CME",
      "en": "Chicago Mercantile Exchange",
      "ko": "시카고상품거래소"
-    }
-   ]
-  },
-  {
-   "id": "20261221-senate-chips",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 2,
-   "time": "12/21 하원 표결 · 12/22 개장 전",
-   "category": "정책·지정학",
-   "importance": 3,
-   "korea": true,
-   "source": "Quartz",
-   "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
-   "title_en": "House passes AI chip export bill 331-0, sending it to Trump",
-   "title_ko": "하원, 대중 AI 칩 수출통제 패키지 331대0 통과… 트럼프 서명 대기, 중국 '반격' 예고에 반도체주 급락",
-   "summary_ko": "하원이 21일 상원 통과 대중 첨단 칩 수출통제 패키지를 331대0으로 가결해 트럼프 대통령에게 넘겼고, 22일 개장 전 엔비디아는 5% 안팎 내렸습니다.",
-   "detail_ko": [
-    "상원이 20일(일) 통과시킨 수출통제현대화법(Export Controls Modernization Act)을 하원이 21일(월) 331대0으로 처리해 대통령 서명 단계만 남았습니다. 서명 여부는 아직 확인되지 않았고, 뉴욕타임스(NYT)는 트럼프 대통령이 그간 칩 수출 규제 강화에 소극적이어서 불투명하다고 전한 것으로 알려졌습니다.",
-    "보도에 따르면 법안은 중국·이란·러시아 등으로의 첨단 AI 칩 수출 규제와 위치 추적 장치, 더 엄격한 수출 허가, 처벌 강화를 담았고, 엔비디아 블랙웰 칩의 대중 판매를 막는 내용이 포함됐습니다. 중국행 승인 때는 의회에 통보하도록 하는 조항도 있습니다.",
-    "중국 상무부는 22일 미국이 계속 이 길을 가면 '대응 조치를 취하겠다'고 밝혔지만 구체적 수단은 언급하지 않았습니다.",
-    "22일 개장 전 엔비디아 -4.7~5.2%, AMD -5%대, 마벨 -6.5%, 램리서치 -5~7%, 어플라이드머티어리얼즈 -4.6~6.7%, ASML -4.6~4.9% 등 반도체와 장비주가 일제히 내렸고, 반도체 ETF(SMH)는 4%대 하락했습니다."
-   ],
-   "impact_ko": "서명이 현실화하면 엔비디아의 중국 매출과 장비업체의 서비스·판매가 줄어들 수 있고, 중국의 보복 가능성이 겹쳐 반도체 변동성이 커질 수 있습니다.",
-   "korea_ko": "22일 서울 증시에서 SK하이닉스가 5.2%, 삼성전자가 3.6% 내렸다고 전해졌고, 한국 업체의 중국 공장·장비 반입에 미칠 영향과 미 법안의 최종 서명 여부가 23일 이후 코스피 변수입니다.",
-   "tickers": [
-    "NVDA",
-    "AMD",
-    "LRCX",
-    "KLAC",
-    "AMAT",
-    "ASML",
-    "SMH"
-   ],
-   "terms": [
-    {
-     "abbr": "AI",
-     "en": "Artificial Intelligence",
-     "ko": "인공지능"
-    },
-    {
-     "abbr": "ETF",
-     "en": "Exchange-Traded Fund",
-     "ko": "상장지수펀드"
-    },
-    {
-     "abbr": "SMH",
-     "en": "VanEck Semiconductor ETF",
-     "ko": "반에크 반도체 ETF"
-    },
-    {
-     "abbr": "NYT",
-     "en": "New York Times",
-     "ko": "뉴욕타임스"
-    }
-   ]
-  },
-  {
-   "id": "20261222-premarket",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 1,
-   "time": "12/22 장 마감",
-   "category": "시황",
-   "importance": 3,
-   "korea": true,
-   "source": "Invezz",
-   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks",
-   "title_en": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-   "title_ko": "뉴욕증시 4거래일 연속 상승 마감 끊겨… 반도체 급락에 나스닥 1.1%↓, 다우는 보합",
-   "summary_ko": "22일 나스닥 종합이 1.08% 내린 24,737.66, S&P 500이 0.45% 내린 7,318.12에 마감해 4거래일 연속 상승세가 멈췄습니다.",
-   "detail_ko": [
-    "22일 정규장 종가는 다우 49,783.13(-0.03%), S&P 500 7,318.12(-0.45%), 나스닥 종합 24,737.66(-1.08%)입니다. 다우는 사실상 보합이었지만 기술주 비중이 큰 나스닥이 가장 크게 밀렸습니다.",
-    "하원이 21일 통과시킨 AI 칩 수출통제 패키지가 대통령 서명을 앞두고 반도체주 매도를 불렀습니다. 엔비디아가 4~5% 내렸고 AMD는 5% 넘게, 인텔은 4% 가까이, 마이크론은 3%가량, 브로드컴과 퀄컴은 2%대 하락했습니다. 반도체 상장지수펀드(ETF)인 반에크 반도체 ETF(SMH)는 약 4% 내렸습니다. 메타와 아마존은 올랐습니다.",
-    "장중 한때 AMD는 8%대, 브로드컴은 5%대까지 밀렸다가 낙폭을 일부 줄였습니다. 10년물 국채금리는 5% 안팎을 유지했고, 컨퍼런스보드 12월 소비자신뢰지수가 92.2로 급락한 점도 투자심리에 부담이었습니다.",
-    "시장은 23일 오전 8시 30분 발표되는 11월 근원 개인소비지출(PCE) 물가와 3분기 국내총생산(GDP) 확정치를 주시하고 있으며, 24일은 조기 폐장입니다."
-   ],
-   "impact_ko": "반도체 쏠림이 컸던 최근 상승 흐름이 수출통제와 5% 금리라는 이중 부담에 흔들렸습니다. 23일 PCE 결과가 연말 증시 방향의 변수입니다.",
-   "korea_ko": "엔비디아·반도체 약세는 23일 코스피 반도체 대형주(삼성전자·SK하이닉스)에 부담이고, 장비 수출통제 강화 논의는 한국 장비·소재 업체에도 변수입니다.",
-   "tickers": [
-    "SPX",
-    "IXIC",
-    "DJI",
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "MU",
-    "SMH"
-   ],
-   "terms": [
-    {
-     "abbr": "S&P 500",
-     "en": "Standard & Poor's 500",
-     "ko": "스탠더드앤드푸어스 500 지수"
-    },
-    {
-     "abbr": "ETF",
-     "en": "Exchange-Traded Fund",
-     "ko": "상장지수펀드"
-    },
-    {
-     "abbr": "SMH",
-     "en": "VanEck Semiconductor ETF",
-     "ko": "반에크 반도체 ETF"
-    },
-    {
-     "abbr": "PCE",
-     "en": "Personal Consumption Expenditures",
-     "ko": "개인소비지출 물가지수"
-    },
-    {
-     "abbr": "GDP",
-     "en": "Gross Domestic Product",
-     "ko": "국내총생산"
-    },
-    {
-     "abbr": "AMD",
-     "en": "Advanced Micro Devices",
-     "ko": "어드밴스트 마이크로 디바이시스"
-    }
-   ]
-  },
-  {
-   "id": "20261222-yields-hike",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 3,
-   "time": "12/22 개장 전",
-   "category": "연준·금리",
-   "importance": 3,
-   "korea": true,
-   "source": "ATFX",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight",
-   "title_en": "Wall Street Extends Rally, Yields Top 5% Ahead of PCE and GDP",
-   "title_ko": "미 10년물 금리 5% 웃돌아… 1월 연준 금리 인상 확률 85%, 23일 PCE가 분수령",
-   "summary_ko": "10년물 국채금리가 5%를 웃도는 가운데 시장은 내년 1월 연준의 0.25%p 추가 인상 가능성을 85%로 반영하고 있습니다.",
-   "detail_ko": [
-    "21일 마감 기준 10년물 금리는 5.013%(+3.8bp), 2년물은 4.854%였고, 22일 개장 전에도 5% 안팎을 유지했습니다. 달러지수는 106.15 수준입니다.",
-    "CME 페드워치(FedWatch)는 1월 연준 회의에서 0.25%p 인상(현 4.00~4.25%에서 4.25~4.50%) 확률을 약 85%로 보고 있습니다. 이번 인상 기대는 12월 9일 연준 결정 이후 가장 높은 수준이라는 보도도 있습니다.",
-    "23일(수) 오전 8시 30분 11월 근원 개인소비지출(PCE) 물가(예상 전월비 +0.2%)와 3분기 GDP 확정치(예상 연율 4.3%)가 나옵니다. 예상보다 뜨거우면 금리 부담이 더 커질 수 있습니다.",
-    "BTIG의 조너선 크린스키는 나스닥이 오를수록 시장이 반영하는 금리 경로도 높아져 증시 반등이 '자기 발목을 잡을' 수 있다고 지적했습니다.",
-    "[23일 업데이트] 11월 근원 PCE는 전년 대비 3.4%로 예상을 웃돌았고 10년물 금리는 5.02%를 넘었습니다. 폴리마켓의 1월 인상 확률은 87%로 올랐습니다."
-   ],
-   "impact_ko": "5% 금리와 높은 인상 확률은 성장주·반도체 밸류에이션에 부담이고, 23일 PCE가 결과에 따라 연말 증시 방향을 가를 수 있습니다.",
-   "korea_ko": "미 금리 상승과 강달러는 원/달러 환율 상승 압력으로 작용해 외국인 수급과 코스피에 부담을 줄 수 있습니다.",
-   "tickers": [
-    "^TNX",
-    "DXY",
-    "PCE",
-    "GDP"
-   ],
-   "terms": [
-    {
-     "abbr": "PCE",
-     "en": "Personal Consumption Expenditures",
-     "ko": "개인소비지출 물가지수"
-    },
-    {
-     "abbr": "GDP",
-     "en": "Gross Domestic Product",
-     "ko": "국내총생산"
-    },
-    {
-     "abbr": "CME",
-     "en": "Chicago Mercantile Exchange",
-     "ko": "시카고상품거래소"
-    },
-    {
-     "abbr": "bp",
-     "en": "basis point",
-     "ko": "베이시스포인트(0.01%p)"
-    },
-    {
-     "abbr": "BTIG",
-     "en": "BTIG",
-     "ko": "미국 투자·리서치 업체 BTIG"
-    }
-   ]
-  },
-  {
-   "id": "20261222-oil-hormuz",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 4,
-   "time": "12/22 장중",
-   "category": "원자재",
-   "importance": 3,
-   "korea": true,
-   "source": "TMGM",
-   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/attacks-on-saudi-energy-sites-lift-crude-oil-for-a-fifth-day-202612221642",
-   "title_en": "",
-   "title_ko": "WTI 5거래일 연속 상승해 85달러 육박… 후티 '사우디 에너지 시설 공격' 주장에 공급 불안",
-   "summary_ko": "22일 WTI가 장중 85달러 턱밑까지 올라 12월 3일 이후 최고 수준을 기록했고, 5거래일째 오름세입니다.",
-   "detail_ko": [
-    "TheStreet는 호르무즈 해협 인근 유조선 공격과 사우디 관련 시설 피격 소식으로 WTI가 4% 올랐다고 전했습니다. 같은 시각 브렌트유는 91.92달러까지 오른 것으로 알려졌습니다.",
-    "21일 정규장 마감 기준 WTI는 81.67달러(+1.2%), 브렌트는 90.76달러(+0.8%)였습니다. 17일(목)에는 이란이 하루 새 유조선 최소 8척을 공격했다는 보도가 있었고 국제에너지기구(IEA)는 11월 전 세계 공급이 하루 230만 배럴 줄었다고 집계했습니다.",
-    "이날 개장 전 엑슨모빌은 1.6~1.9% 올랐고, 금은 1.1% 내린 온스당 3,595달러였습니다.",
-    "오후 4시 30분 미국석유협회(API) 재고, 23일 EIA 재고 발표가 단기 변수입니다.",
-    "이날 예멘 후티 반군은 사우디 동부 가스 플랜트, 리야드의 아람코 시설, 지잔 항구를 공격했다고 주장했습니다. 사우디는 피해를 확인하지 않았습니다."
-   ],
-   "impact_ko": "유가 급등은 물가 우려와 금리 상승 압력을 키우고 에너지주에는 호재, 항공·운송주에는 부담입니다.",
-   "korea_ko": "원유 수입 의존도가 높은 한국은 유가 상승이 무역수지와 정유·화학·항공 업종 비용에 부담입니다.",
-   "tickers": [
-    "CL=F",
-    "BZ=F",
-    "XOM"
-   ],
-   "terms": [
-    {
-     "abbr": "WTI",
-     "en": "West Texas Intermediate",
-     "ko": "서부텍사스산원유"
-    },
-    {
-     "abbr": "IEA",
-     "en": "International Energy Agency",
-     "ko": "국제에너지기구"
-    },
-    {
-     "abbr": "API",
-     "en": "American Petroleum Institute",
-     "ko": "미국석유협회"
-    },
-    {
-     "abbr": "EIA",
-     "en": "Energy Information Administration",
-     "ko": "미 에너지정보청"
-    }
-   ]
-  },
-  {
-   "id": "20261222-adp-weekly",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 5,
-   "time": "12/22 08:15 ET",
-   "category": "경제지표",
-   "importance": 2,
-   "korea": false,
-   "source": "TheStreet",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
-   "title_en": "",
-   "title_ko": "ADP 주간 고용 4주 평균 3만6천 명으로 둔화… 1월 말 이후 최저, 12월 고용 약세 신호",
-   "summary_ko": "ADP 주간 집계에서 최근 4주 평균 민간 고용 증가가 3만6천 명으로 떨어져 올해 1월 말 이후 가장 낮았습니다.",
-   "detail_ko": [
-    "TheStreet에 따르면 ADP 주간 데이터는 12월 5일까지 4주간 고용이 1만9천 명 늘었고(주당 약 4,750명), 직전 기간은 5천 명에서 1만1천 명으로 상향됐습니다.",
-    "4주 평균은 3만6천 명으로 1월 31일 종료 기간 이후 최저이며, 월간 환산 증가폭은 약 2만600명 수준입니다. 노동통계국(BLS) 민간 고용은 11월 5만6천 명으로 10월(약 10만1천 명)에서 줄었습니다.",
-    "TheStreet는 12월 고용보고서 신호가 약하다고 평가했습니다."
-   ],
-   "impact_ko": "고용 둔화는 금리 인상 부담을 일부 덜 수 있으나, 물가가 높아 연준이 인상 기조를 유지할지 불투명합니다.",
-   "korea_ko": "",
-   "tickers": [
-    "ADP"
-   ],
-   "terms": [
-    {
-     "abbr": "ADP",
-     "en": "Automatic Data Processing",
-     "ko": "미 민간 급여처리업체 ADP(민간 고용지표 발표)"
-    },
-    {
-     "abbr": "BLS",
-     "en": "Bureau of Labor Statistics",
-     "ko": "노동통계국"
-    }
-   ]
-  },
-  {
-   "id": "20261222-conf-board",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 2,
-   "time": "12/22 10:00 ET",
-   "category": "경제지표",
-   "importance": 3,
-   "korea": false,
-   "source": "Reuters(Investing.com)",
-   "url": "https://investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
-   "title_en": "US consumer confidence falls in December amid stock market selloff",
-   "title_ko": "12월 소비자신뢰지수 92.2로 10포인트 급락… 예상(102.0) 크게 밑돌아",
-   "summary_ko": "컨퍼런스보드 12월 소비자신뢰지수가 92.2로 전월(수정 102.4)보다 10.2포인트 떨어졌고 예상치 102.0을 크게 밑돌았습니다.",
-   "detail_ko": [
-    "컨퍼런스보드(Conference Board)가 발표한 12월 소비자신뢰지수는 92.2로 11월 수정치 102.4에서 급락했습니다. 이코노미스트 예상은 102.0이었습니다.",
-    "향후 기대를 보여주는 기대지수는 73.8로 9.2포인트 떨어져, 경기침체 신호로 여겨지는 80 아래에 머물렀습니다.",
-    "일자리가 '풍부하다'는 응답은 30.1%에서 26.3%로 줄고, '구하기 어렵다'는 응답은 17.9%에서 20.4%로 늘어 노동시장 평가 격차가 12.2%에서 5.9%로 좁혀졌습니다. 향후 12개월 기대 인플레이션 중앙값은 4.5%에서 4.4%로 소폭 낮아졌습니다.",
-    "자동차 구매 계획(10.2%)과 주택 구매 계획(5.3%), 휴가 계획(40.3%)이 모두 줄었고, 주관식 응답에서는 높은 물가와 전쟁·지정학 갈등에 대한 불만이 계속 언급됐습니다."
-   ],
-   "impact_ko": "소비 심리 악화는 경기 둔화 우려를 키우지만 물가가 높아 연준이 금리 인상 기조를 접기는 어렵다는 점이 부담입니다.",
-   "korea_ko": "",
-   "tickers": [
-    "CB",
-    "SPX"
-   ],
-   "terms": [
-    {
-     "abbr": "Conference Board",
-     "en": "The Conference Board",
-     "ko": "미국 민간 경제조사기관 컨퍼런스보드"
-    }
-   ]
-  },
-  {
-   "id": "20261222-nvidia-sp-downgrade",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 6,
-   "time": "12/22 장중",
-   "category": "AI·반도체",
-   "importance": 3,
-   "korea": true,
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-   "title_en": "S&P cuts Nvidia's credit rating, warns of another downgrade over China risks",
-   "title_ko": "S&P, 엔비디아 신용등급 AA에서 AA-로 한 단계 강등… 전망은 '부정적'",
-   "summary_ko": "S&P글로벌레이팅스가 엔비디아의 장기 신용등급을 AA에서 AA-로 낮추고 등급 전망을 부정적으로 제시했습니다.",
-   "detail_ko": [
-    "S&P는 경영진 감독 미흡과 이른바 '톤 앳 더 톱'(경영진의 윤리·통제 의식)이 적절히 세워지지 않았다는 점을 이유로 들며, 경영·지배구조 평가를 '중립'에서 '다소 부정적'으로 내렸습니다. 단기 등급은 A-1+를 유지했습니다.",
-    "전직 임원 관련 보고가 적절한 책임자에게 전달되지 않았고, 경영진 관련 신고를 언제 상부에 올릴지 내부 신고 정책에 명시돼 있지 않았으며, 일부 고위 경영진이 이해상충 정책이 요구하는 개인적 관계를 공개하지 않았다고 지적했습니다.",
-    "추가 강등 요인으로는 과거 중국 매출 노출 공시가 오해를 불렀다는 조사 결과, 중대한 수출 규정 위반, 조정 부채가 상각전영업이익(EBITDA)의 1.5배를 넘는 경우를 꼽았습니다. 엔비디아는 현금성 자산 535억 달러, 부채 325억 달러를 보유하고 있습니다.",
-    "엔비디아는 이번 문제가 재무제표 오류로 이어지지 않았다고 밝혔고, 대만 내 단일 고객에 대한 수출통제 제품 인도를 점검 중입니다. 법무부·상무부·증권거래위원회(SEC)와 주 당국이 조사 중입니다. 이날 주가는 칩 수출통제 법안과 맞물려 4~5% 하락했습니다."
-   ],
-   "impact_ko": "재무 건전성보다 지배구조 리스크가 부각돼 AI 대장주 프리미엄에 부담입니다. 조사 결과에 따라 추가 강등과 주가 변동성이 커질 수 있습니다.",
-   "korea_ko": "엔비디아에 HBM을 공급하는 SK하이닉스·삼성전자 투자심리에 부정적 요인으로 작용할 수 있습니다.",
-   "tickers": [
-    "NVDA"
-   ],
-   "terms": [
-    {
-     "abbr": "S&P",
-     "en": "Standard & Poor's",
-     "ko": "스탠더드앤드푸어스(신용평가사)"
-    },
-    {
-     "abbr": "EBITDA",
-     "en": "Earnings Before Interest, Taxes, Depreciation and Amortization",
-     "ko": "상각전영업이익"
-    },
-    {
-     "abbr": "SEC",
-     "en": "Securities and Exchange Commission",
-     "ko": "미 증권거래위원회"
-    },
-    {
-     "abbr": "HBM",
-     "en": "High Bandwidth Memory",
-     "ko": "고대역폭 메모리"
-    }
-   ]
-  },
-  {
-   "id": "20261222-kbh",
-   "market": "US",
-   "date": "2026-12-22",
-   "order": 7,
-   "time": "12/22 장 마감 후",
-   "category": "기업·실적",
-   "importance": 2,
-   "korea": false,
-   "source": "Investing.com",
-   "url": "https://www.investing.com/news/earnings/kb-home-stock-drops-4-as-q4-earnings-and-revenue-miss-estimates-5101236",
-   "title_en": "KB Home stock drops 4% as Q4 earnings and revenue miss estimates",
-   "title_ko": "주택건설 KB홈, 분기 실적 예상 밑돌아 시간외 4%↓… 신규 주문 24% 감소",
-   "summary_ko": "KB홈의 9~11월 분기 조정 주당순이익이 1.07달러로 예상(1.22달러)에 못 미쳤고 시간외 주가는 4% 내렸습니다.",
-   "detail_ko": [
-    "11월 30일 마감 분기 매출은 15억 4천만 달러로 예상(15억 6천만 달러)을 소폭 밑돌며 전년보다 9% 줄었습니다. 인도 주택은 3,240채로 10% 감소했습니다.",
-    "신규 순주문은 1,827건으로 24% 줄었고 계약 취소율은 18%에서 25%로 높아졌습니다. 수주 잔고는 2,985채(13억 4천만 달러)로 5% 감소했습니다.",
-    "회사는 모기지 금리 상승, 끈질긴 물가, 지정학 불안으로 구매자들이 관망한다고 설명했습니다. 로버트 맥그리비 CEO는 내년 1분기 매출과 수익성이 올해 중 저점이 될 것으로 내다봤고, 1분기 주택 매출은 9억~9억 5천만 달러로 제시했습니다."
-   ],
-   "impact_ko": "금리 5% 환경에서 주택 수요 둔화가 이어지고 있음을 보여 주택건설·건자재 업종에 부담입니다.",
-   "korea_ko": "",
-   "tickers": [
-    "KBH"
-   ],
-   "terms": [
-    {
-     "abbr": "CEO",
-     "en": "Chief Executive Officer",
-     "ko": "최고경영자"
     }
    ]
   },
@@ -1514,6 +1136,219 @@
    "terms": [],
    "market": "US",
    "date": "2026-12-29"
+  },
+  {
+   "id": "20261230-open",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 1,
+   "time": "12/30 09:35 ET",
+   "category": "시황",
+   "importance": 3,
+   "korea": false,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
+   "title_ko": "뉴욕증시 보합권 출발… 연준 의사록 앞두고 관망, 사이버보안주만 강세",
+   "summary_ko": "S&P 500과 다우, 나스닥이 모두 ±0.05% 안쪽에서 출발했고 오후 2시 연준 의사록을 기다리는 관망세입니다.",
+   "detail_ko": [
+    "개장 직후 S&P 500은 7,390대, 다우존스산업평균(DJIA)은 5만 460선, 나스닥종합지수는 2만 4,900선에서 거의 움직이지 않았습니다. 연말 연휴 주간이라 거래량이 얇습니다.",
+    "화요일 구글의 제미나이 모델 코드 유출 공시 여파로 크라우드스트라이크와 팰로앨토네트웍스 등 사이버보안주가 3~4% 올랐습니다. 반면 엔비디아는 1~2%대 약세, 알파벳도 이틀째 내렸습니다.",
+    "10년물 국채금리는 5.08%로 4주 만에 가장 높고, 변동성지수(VIX)는 15.6 안팎입니다. 산타 랠리 구간(연말 마지막 5거래일+새해 첫 2거래일) 첫 사흘 수익률은 약 0.2%로 집계됩니다."
+   ],
+   "impact_ko": "금리가 5%를 웃도는 가운데 의사록 내용이 장 방향을 가를 수 있습니다. 목요일은 정상 거래, 금요일(1/1)은 휴장입니다.",
+   "tickers": [
+    "SPX",
+    "DJI",
+    "IXIC",
+    "VIX",
+    "CRWD",
+    "PANW",
+    "NVDA"
+   ],
+   "terms": [
+    {
+     "abbr": "VIX",
+     "en": "CBOE Volatility Index",
+     "ko": "변동성지수"
+    },
+    {
+     "abbr": "DJIA",
+     "en": "Dow Jones Industrial Average",
+     "ko": "다우존스산업평균지수"
+    }
+   ]
+  },
+  {
+   "id": "20261230-yields-dollar",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 2,
+   "time": "12/30 장 개장 전후",
+   "category": "연준·금리",
+   "importance": 3,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
+   "title_ko": "10년물 5.08%로 4주 만의 최고, 달러는 22개월 최고… 오늘 오후 2시 연준 의사록 공개",
+   "summary_ko": "10년물 국채금리가 5.08%로 4주 내 최고치를 찍었고 달러도 22개월 만의 고점까지 올라, 오후 2시 12월 FOMC 의사록에 시선이 쏠립니다.",
+   "detail_ko": [
+    "10년물 국채금리는 전날보다 0.02%p 올라 5.08%이고, 2년물은 4.86% 안팎입니다. 달러는 의사록 공개를 앞두고 22개월 만의 최고 수준으로 올랐고, 금은 금리 상승 부담에 약세를 이어갔습니다.",
+    "연방준비제도(Fed)는 12월 9일 연방기금금리 목표를 4.00~4.25%로 0.25%p 올렸습니다. 점도표 중간값은 2027년 두 차례 추가 인상이고, 위원 19명 중 8명은 세 차례를 예상합니다.",
+    "시카고상품거래소(CME) 페드워치는 1월 27일 0.25%p 인상 확률을 약 85%로 반영합니다. 의사록에서 인상 속도와 인플레이션 우려를 어떻게 적었는지가 관건입니다."
+   ],
+   "impact_ko": "의사록이 인상 지속 쪽으로 읽히면 금리·달러 상승과 기술주 부담이 이어질 수 있고, 신중한 표현이 많으면 안도할 여지가 있습니다.",
+   "korea_ko": "달러 강세와 미 금리 상승은 원화 약세 압력과 외국인 수급 부담으로 이어질 수 있어 코스피, 특히 반도체 대형주에 변수입니다.",
+   "tickers": [
+    "US10Y",
+    "US2Y",
+    "DXY",
+    "FOMC"
+   ],
+   "terms": [
+    {
+     "abbr": "FOMC",
+     "en": "Federal Open Market Committee",
+     "ko": "연방공개시장위원회"
+    },
+    {
+     "abbr": "CME",
+     "en": "Chicago Mercantile Exchange",
+     "ko": "시카고상품거래소"
+    }
+   ]
+  },
+  {
+   "id": "20261227-trump-fed-enemy",
+   "market": "US",
+   "date": "2026-12-27",
+   "order": 1,
+   "time": "12/27 (일) 트루스소셜",
+   "category": "주요 발언",
+   "importance": 3,
+   "korea": false,
+   "source": "stockanalysis.com",
+   "url": "https://stockanalysis.com/news/trump-calls-fed-most-dangerous-enemy/",
+   "title_en": "Trump calls Fed most dangerous enemy",
+   "title_ko": "트럼프 '연준이 중국·러시아보다 위험한 적'… 세계에서 가장 낮은 금리 요구",
+   "summary_ko": "트럼프 대통령이 SNS에서 연준을 '가장 크고 위험한 적'이라 부르며 미국이 세계 최저 금리를 가져야 한다고 주장했습니다.",
+   "detail_ko": [
+    "도널드 트럼프 대통령은 12월 27일(일) 트루스소셜 글에서 연준(Fed)을 중국이나 러시아보다 위험한 '적'이라고 표현하고, 미국이 세계에서 가장 낮은 금리를 가져야 한다고 썼습니다. 주요국 기준금리를 비교한 도표도 함께 올렸습니다.",
+    "그는 이자 비용이 정부의 '가장 큰 비용'이라고 주장했지만, 보도에 따르면 2026 회계연도 순이자 지출은 약 1조 1천억 달러로 사회보장 지출 등보다 작습니다. 연준은 논평을 거부했습니다.",
+    "연준은 12월 9일 만장일치로 금리를 4.00~4.25%로 올렸으며, 1월 27일 추가 인상 확률은 시장에서 85% 안팎으로 평가됩니다. 글 직후 S&P 500 선물은 0.4% 안팎 내렸습니다."
+   ],
+   "impact_ko": "연준 독립성 논란이 다시 부각되면 장기금리 변동성이 커질 수 있습니다. 다만 1월 인상 기대는 크게 바뀌지 않았습니다.",
+   "tickers": [
+    "FOMC",
+    "US10Y",
+    "SPX"
+   ],
+   "terms": [
+    {
+     "abbr": "Fed",
+     "en": "Federal Reserve",
+     "ko": "미국 연방준비제도"
+    }
+   ]
+  },
+  {
+   "id": "20261230-brent-dip",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 3,
+   "time": "12/30 개장 직후",
+   "category": "원자재",
+   "importance": 2,
+   "korea": true,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
+   "title_ko": "브렌트유 2% 하락해 85달러선… 이란 협상 기대에 올해 상승폭 일부 반납",
+   "summary_ko": "브렌트유가 약 2% 내린 배럴당 85달러 안팎으로 거래되며 전날 87달러 아래로 밀린 흐름을 이어갔습니다.",
+   "detail_ko": [
+    "브렌트유는 개장 직후 약 2% 하락한 85달러선이고, 미국 원유 ETF(USO)도 2.5% 안팎 내렸습니다. 전날 브렌트는 89.37달러에서 87달러까지 밀렸습니다.",
+    "트럼프 대통령은 이란이 합의를 원해 '절박하다'고 말했고, 한편 이란 혁명수비대는 호르무즈 해협에서 유조선 두 척이 폭발했다고 주장해 공급 불안은 남아 있습니다. 시장의 관심은 쿠바 타격 이후 정세로도 옮겨갔습니다.",
+    "브렌트유는 올해 40%대 올랐고, 연말 얇은 거래량 속에 변동폭이 커질 수 있습니다."
+   ],
+   "impact_ko": "유가 하락은 인플레이션 우려를 다소 덜지만, 중동 변수가 남아 있어 방향성은 불확실합니다.",
+   "korea_ko": "유가 하락은 원유 수입 비중이 큰 한국의 무역수지와 항공·정유·화학 업종 비용에 긍정적입니다.",
+   "tickers": [
+    "BRENT",
+    "WTI",
+    "USO"
+   ],
+   "terms": [
+    {
+     "abbr": "ETF",
+     "en": "Exchange-Traded Fund",
+     "ko": "상장지수펀드"
+    },
+    {
+     "abbr": "WTI",
+     "en": "West Texas Intermediate",
+     "ko": "서부텍사스산 원유"
+    }
+   ]
+  },
+  {
+   "id": "20261230-broadcom-oracle",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 4,
+   "time": "12/30 개장 전",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": false,
+   "source": "Yahoo Finance (The Information 인용)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "title_en": "",
+   "title_ko": "'오라클 157억 달러 AI칩 구매, 엔비디아 아닌 브로드컴이 자금 지원' 보도",
+   "summary_ko": "디인포메이션은 브로드컴이 설계한 AI 칩 구매 자금을 엔비디아가 아니라 브로드컴이 대고 있다고 보도했습니다.",
+   "detail_ko": [
+    "디인포메이션(The Information)에 따르면 오라클이 사들이는 157억 달러 규모의 브로드컴 설계 AI 칩('Jalapeño') 거래에서 자금을 대는 쪽은 브로드컴입니다. 이는 앞서 엔비디아가 자금을 댄다고 한 세마포(Semafor) 보도와 다릅니다.",
+    "공급업체가 고객의 AI 칩 구매 자금을 직접 지원하는 구조는 AI 투자 거품 우려를 키우는 요소로 자주 거론됩니다. 해당 보도는 회사의 공식 확인을 거치지 않은 것입니다."
+   ],
+   "impact_ko": "AI 인프라 투자의 자금 조달 방식에 대한 시장의 경계가 다시 커질 수 있습니다. 개장 직후 브로드컴은 0.4%, 엔비디아는 1.9% 안팎 움직였습니다.",
+   "tickers": [
+    "AVGO",
+    "ORCL",
+    "NVDA"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
+  },
+  {
+   "id": "20261230-asia-kospi",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 5,
+   "time": "12/30 아시아 장",
+   "category": "시황",
+   "importance": 2,
+   "korea": true,
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-indicate-positive-open-on-dec-30-us-fed-minutes-in-focus/article-205838/",
+   "title_en": "Dow Jones, S&P 500, Nasdaq futures indicate positive open on Dec 30; US Fed minutes in focus",
+   "title_ko": "아시아 증시 엇갈려… 코스피 1.1% 하락, 닛케이 0.5%↑·항셍 1%↑",
+   "summary_ko": "수요일 아시아장에서 코스피가 1.1% 내렸고 일본 닛케이는 0.5%, 홍콩 항셍은 1% 올랐습니다.",
+   "detail_ko": [
+    "집계 시점 기준 닛케이225는 0.5%, 항셍지수는 1%, 상하이종합은 0.59% 올랐고 코스피는 1.1%, 싱가포르 FTSE는 0.64%, 인도 센섹스는 0.77% 내렸습니다.",
+    "코스피는 28일 2.05% 하락 후 29일 반등했으나 다시 약세입니다. 미 국채금리 5% 안팎, 칩 수출통제법 시행 임박이 부담으로 거론됩니다. 이 수치는 장중 집계라 최종 종가와 다를 수 있습니다."
+   ],
+   "impact_ko": "아시아 약세는 미국 반도체주 투자심리에 참고 요인이지만 영향은 제한적입니다.",
+   "korea_ko": "외국인 수급과 원화 약세가 연말 마지막 거래일들의 코스피 변동성을 키울 수 있습니다.",
+   "tickers": [
+    "KOSPI",
+    "N225",
+    "HSI"
+   ],
+   "terms": []
   }
  ]
 }
