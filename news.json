@@ -1,5 +1,5 @@
 {
- "updated_ko": "2026.12.31 (목) 00:10 KST",
+ "updated_ko": "2026.12.31 (목) 07:10 KST",
  "news": [
   {
    "id": "20261223-pce-nov",
@@ -1142,29 +1142,31 @@
    "market": "US",
    "date": "2026-12-30",
    "order": 1,
-   "time": "12/30 09:35 ET",
+   "time": "12/30 장 마감",
    "category": "시황",
    "importance": 3,
    "korea": false,
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "title_ko": "뉴욕증시 보합권 출발… 연준 의사록 앞두고 관망, 사이버보안주만 강세",
-   "summary_ko": "S&P 500과 다우, 나스닥이 모두 ±0.05% 안쪽에서 출발했고 오후 2시 연준 의사록을 기다리는 관망세입니다.",
+   "source": "AP·Yahoo Finance",
+   "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
+   "title_en": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "title_ko": "뉴욕증시 3거래일 연속 하락 마감… S&P 500 0.8%↓·다우 1%↓, 의사록 '추가 인상' 확인에 기술주 약세",
+   "summary_ko": "S&P 500이 0.8%, 다우가 1%, 나스닥이 0.8% 내리며 사흘째 밀렸고, 사이버보안주만 오르고 11개 업종이 대부분 약세였습니다.",
    "detail_ko": [
-    "개장 직후 S&P 500은 7,390대, 다우존스산업평균(DJIA)은 5만 460선, 나스닥종합지수는 2만 4,900선에서 거의 움직이지 않았습니다. 연말 연휴 주간이라 거래량이 얇습니다.",
-    "화요일 구글의 제미나이 모델 코드 유출 공시 여파로 크라우드스트라이크와 팰로앨토네트웍스 등 사이버보안주가 3~4% 올랐습니다. 반면 엔비디아는 1~2%대 약세, 알파벳도 이틀째 내렸습니다.",
-    "10년물 국채금리는 5.08%로 4주 만에 가장 높고, 변동성지수(VIX)는 15.6 안팎입니다. 산타 랠리 구간(연말 마지막 5거래일+새해 첫 2거래일) 첫 사흘 수익률은 약 0.2%로 집계됩니다."
+    "S&P 500은 약 0.8%, 다우존스산업평균(DJIA)은 약 1%, 나스닥종합지수는 약 0.8% 내려 마감했습니다. 세 지수 모두 사흘 연속 하락이며 S&P 500은 4개월 연속 월간 하락이 확실시됩니다. 소형주 러셀 2000은 1.6% 안팎으로 더 크게 내렸습니다.",
+    "엔비디아(약 -2.5%), 메타(-3.1%), 마이크론(-2.4%), 브로드컴(-1.7%) 등 AI·반도체 대형주가 하락을 이끌었습니다. 칩 수출통제법 시행을 앞둔 부담과 AI 투자 수익성에 대한 의구심이 겹쳤습니다.",
+    "반대로 AI 해킹 우려 속에 옥타(+5.3%), 크라우드스트라이크(+3.1%), 팰로앨토네트웍스(+2.6%), 포티넷(+2.4%) 등 사이버보안주는 올랐습니다. 10년물 국채금리는 5.06% 안팎으로 거의 변동이 없었고, 변동성지수(VIX)는 약 17로 올랐습니다.",
+    "오후 2시에 공개된 12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절할 것으로 본 사실이 확인되며 투자심리가 위축됐습니다. 내일(12/31)은 정상 거래이고 1월 1일은 휴장입니다."
    ],
-   "impact_ko": "금리가 5%를 웃도는 가운데 의사록 내용이 장 방향을 가를 수 있습니다. 목요일은 정상 거래, 금요일(1/1)은 휴장입니다.",
+   "impact_ko": "금리 인상 지속 신호와 AI주 부담이 겹치며 연말 '산타 랠리'는 실종됐습니다. 마지막 거래일 포트폴리오 조정 물량이 변수입니다.",
    "tickers": [
     "SPX",
     "DJI",
     "IXIC",
     "VIX",
+    "NVDA",
+    "META",
     "CRWD",
-    "PANW",
-    "NVDA"
+    "PANW"
    ],
    "terms": [
     {
@@ -1183,22 +1185,22 @@
    "id": "20261230-yields-dollar",
    "market": "US",
    "date": "2026-12-30",
-   "order": 2,
-   "time": "12/30 장 개장 전후",
+   "order": 3,
+   "time": "12/30 장 마감",
    "category": "연준·금리",
    "importance": 3,
    "korea": true,
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
    "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "title_ko": "10년물 5.08%로 4주 만의 최고, 달러는 22개월 최고… 오늘 오후 2시 연준 의사록 공개",
-   "summary_ko": "10년물 국채금리가 5.08%로 4주 내 최고치를 찍었고 달러도 22개월 만의 고점까지 올라, 오후 2시 12월 FOMC 의사록에 시선이 쏠립니다.",
+   "title_ko": "10년물 장중 5.08%로 4주 만의 최고 찍고 5.06%로 마감… 달러는 22개월 최고권",
+   "summary_ko": "10년물 국채금리가 장중 5.08%까지 올랐다가 5.06%로 마감했고, 의사록 공개 후에도 금리는 크게 움직이지 않았습니다.",
    "detail_ko": [
     "10년물 국채금리는 전날보다 0.02%p 올라 5.08%이고, 2년물은 4.86% 안팎입니다. 달러는 의사록 공개를 앞두고 22개월 만의 최고 수준으로 올랐고, 금은 금리 상승 부담에 약세를 이어갔습니다.",
     "연방준비제도(Fed)는 12월 9일 연방기금금리 목표를 4.00~4.25%로 0.25%p 올렸습니다. 점도표 중간값은 2027년 두 차례 추가 인상이고, 위원 19명 중 8명은 세 차례를 예상합니다.",
-    "시카고상품거래소(CME) 페드워치는 1월 27일 0.25%p 인상 확률을 약 85%로 반영합니다. 의사록에서 인상 속도와 인플레이션 우려를 어떻게 적었는지가 관건입니다."
+    "시카고상품거래소(CME) 페드워치는 1월 27일 0.25%p 인상 확률을 약 85%로 반영합니다. 오후 의사록은 인상 지속 방향을 확인했으나 금리는 거의 움직이지 않았습니다."
    ],
-   "impact_ko": "의사록이 인상 지속 쪽으로 읽히면 금리·달러 상승과 기술주 부담이 이어질 수 있고, 신중한 표현이 많으면 안도할 여지가 있습니다.",
+   "impact_ko": "의사록이 이미 시장에 반영된 인상 기대(1월 인상 확률 약 85%)를 재확인한 수준이라 금리 반응은 제한적이었지만, 5%대 장기금리는 주식 밸류에이션 부담으로 남습니다.",
    "korea_ko": "달러 강세와 미 금리 상승은 원화 약세 압력과 외국인 수급 부담으로 이어질 수 있어 코스피, 특히 반도체 대형주에 변수입니다.",
    "tickers": [
     "US10Y",
@@ -1256,18 +1258,18 @@
    "id": "20261230-brent-dip",
    "market": "US",
    "date": "2026-12-30",
-   "order": 3,
-   "time": "12/30 개장 직후",
+   "order": 6,
+   "time": "12/30 장 마감",
    "category": "원자재",
    "importance": 2,
    "korea": true,
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "source": "AP",
+   "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
    "title_en": "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-   "title_ko": "브렌트유 2% 하락해 85달러선… 이란 협상 기대에 올해 상승폭 일부 반납",
-   "summary_ko": "브렌트유가 약 2% 내린 배럴당 85달러 안팎으로 거래되며 전날 87달러 아래로 밀린 흐름을 이어갔습니다.",
+   "title_ko": "브렌트유 3.2% 급락해 84.35달러… 이란 협상 기대에 올해 상승폭 일부 반납",
+   "summary_ko": "브렌트유가 3.2% 내린 배럴당 84.35달러로 마감했지만, 이란 공격 이전 수준(72달러)보다는 여전히 높습니다.",
    "detail_ko": [
-    "브렌트유는 개장 직후 약 2% 하락한 85달러선이고, 미국 원유 ETF(USO)도 2.5% 안팎 내렸습니다. 전날 브렌트는 89.37달러에서 87달러까지 밀렸습니다.",
+    "브렌트유는 장중 낙폭이 커져 3.2% 하락한 84.35달러로 마감했습니다. 미국 서부텍사스산(WTI) 2월물은 76달러대로 내려왔습니다.",
     "트럼프 대통령은 이란이 합의를 원해 '절박하다'고 말했고, 한편 이란 혁명수비대는 호르무즈 해협에서 유조선 두 척이 폭발했다고 주장해 공급 불안은 남아 있습니다. 시장의 관심은 쿠바 타격 이후 정세로도 옮겨갔습니다.",
     "브렌트유는 올해 40%대 올랐고, 연말 얇은 거래량 속에 변동폭이 커질 수 있습니다."
    ],
@@ -1295,7 +1297,7 @@
    "id": "20261230-broadcom-oracle",
    "market": "US",
    "date": "2026-12-30",
-   "order": 4,
+   "order": 7,
    "time": "12/30 개장 전",
    "category": "AI·반도체",
    "importance": 2,
@@ -1327,7 +1329,7 @@
    "id": "20261230-asia-kospi",
    "market": "US",
    "date": "2026-12-30",
-   "order": 5,
+   "order": 8,
    "time": "12/30 아시아 장",
    "category": "시황",
    "importance": 2,
@@ -1349,6 +1351,115 @@
     "HSI"
    ],
    "terms": []
+  },
+  {
+   "id": "20261230-fomc-minutes",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 2,
+   "time": "12/30 14:00 ET",
+   "category": "연준·금리",
+   "importance": 3,
+   "korea": true,
+   "source": "Federal Reserve·Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-signal-more-rate-195000910.html",
+   "title_en": "Fed minutes signal more rate hikes ahead in 2027",
+   "title_ko": "12월 FOMC 의사록, 거의 모든 위원 '추가 인상 적절'… 일부는 0.50%p 인상도 거론",
+   "summary_ko": "12월 8~9일 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상이 적절할 것으로 봤고, 일부는 인플레이션이 안 잡히면 0.25%p보다 큰 인상도 가능하다고 했습니다.",
+   "detail_ko": [
+    "연방준비제도(Fed)는 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했고, 의사록에 따르면 이 결정에는 모든 참석자가 찬성했습니다. 다만 두 명은 0.50%p 인상에도 일리가 있다고 봤습니다.",
+    "대부분의 위원이 인플레이션 둔화가 정체됐다고 평가했고, 거의 모두가 물가 위험이 높고 위쪽으로 기울었다고 판단했습니다. 기업의 가격 책정 방식이 바뀌며 물가 상승이 고착될 수 있다는 우려, 데이터센터 투자 수요가 관련 자재 가격을 밀어올린다는 지적도 나왔습니다.",
+    "일부 위원은 경기 활동이 강하고 물가가 끈질기다는 이유로 적정 금리 경로를 9월보다 높였습니다. 참가자 18명 중 17명은 2027년 말 금리가 현재 범위보다 높을 것으로 내다봤습니다.",
+    "위험 요인으로는 기술주 약세, 금융시장 변동성, 지정학이 거론됐습니다. 일부는 긴축이 노동시장을 약화시킬 수 있다고 경고했습니다. 공개 후 국채금리 반응은 미미했고 주가는 하락 마감했습니다."
+   ],
+   "impact_ko": "인상 지속 기대가 재확인되며 1월 27일 FOMC 인상 확률(약 85%)이 유지됐습니다. 큰 폭 인상 가능성이 언급돼 매파 쪽 위험이 조금 커졌습니다.",
+   "korea_ko": "미국 금리 상승이 길어지면 달러 강세와 원화 약세 압력이 이어져 외국인 수급과 코스피 반도체 대형주에 부담입니다.",
+   "tickers": [
+    "FOMC",
+    "US10Y",
+    "DXY",
+    "SPX"
+   ],
+   "terms": [
+    {
+     "abbr": "FOMC",
+     "en": "Federal Open Market Committee",
+     "ko": "연방공개시장위원회"
+    },
+    {
+     "abbr": "Fed",
+     "en": "Federal Reserve",
+     "ko": "미국 연방준비제도"
+    }
+   ]
+  },
+  {
+   "id": "20261230-cyber-rally",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 4,
+   "time": "12/30 장 마감",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": false,
+   "source": "AP",
+   "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
+   "title_en": "Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "title_ko": "AI 해킹 우려에 사이버보안주 급등… 옥타 5%↑·크라우드스트라이크 3%↑, 시장은 하락",
+   "summary_ko": "시장이 내린 날 옥타가 5.3%, 크라우드스트라이크가 3.1%, 팰로앨토네트웍스가 2.6% 오르며 사이버보안주가 독주했습니다.",
+   "detail_ko": [
+    "전날 알파벳의 제미나이 모델 코드 유출 공시에 이어 AI를 이용한 해킹 우려가 커지면서 사이버보안 종목으로 자금이 몰렸습니다.",
+    "옥타(+5.3%), 아카마이(+3%), 크라우드스트라이크(+3.1%), 팰로앨토네트웍스(+2.6%), 포티넷(+2.4%)이 올랐고, 장중에는 러브릭과 센티넬원이 더 크게 뛰기도 했습니다.",
+    "같은 날 연준 의사록 보도에서도 사이버 공격이 경제 위험 요인으로 언급됐다는 보도가 나왔습니다."
+   ],
+   "impact_ko": "기술주가 약한 가운데 사이버보안이 방어적 AI 수혜 테마로 부각됐습니다. 다만 단기 급등 뒤 되돌림 가능성도 있습니다.",
+   "tickers": [
+    "OKTA",
+    "CRWD",
+    "PANW",
+    "FTNT",
+    "AKAM"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
+  },
+  {
+   "id": "20261230-spacex-grok",
+   "market": "US",
+   "date": "2026-12-30",
+   "order": 5,
+   "time": "12/30 장 마감",
+   "category": "AI·반도체",
+   "importance": 2,
+   "korea": false,
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "title_en": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+   "title_ko": "스페이스X 3%↓… '엔지니어들이 앤트로픽 모델로 그록 훈련' 뉴욕타임스 보도",
+   "summary_ko": "뉴욕타임스가 스페이스X 엔지니어들이 앤트로픽의 모델을 몰래 써서 그록을 훈련했다고 보도하자 스페이스X 주가가 약 3% 내렸습니다.",
+   "detail_ko": [
+    "시장 보도에 따르면 뉴욕타임스는 스페이스X 엔지니어들이 앤트로픽 모델을 활용해 AI 모델 '그록'을 훈련했다고 전했고, 스페이스X(SPCX)는 약 3% 하락했습니다.",
+    "앤트로픽 주가는 이날 큰 변동이 없었습니다. 이 보도는 AI 투자 수익성에 대한 불안과 함께 이날 기술주 약세 요인으로 거론됐습니다.",
+    "회사 측 입장이나 사실관계 확인은 아직 제한적이므로 추가 보도를 지켜볼 필요가 있습니다."
+   ],
+   "impact_ko": "AI 기업 간 모델 사용 분쟁 가능성이 부각되며 AI 관련주 투자심리에 부담이 됐습니다.",
+   "tickers": [
+    "SPCX",
+    "NVDA",
+    "META"
+   ],
+   "terms": [
+    {
+     "abbr": "AI",
+     "en": "Artificial Intelligence",
+     "ko": "인공지능"
+    }
+   ]
   }
  ]
 }
